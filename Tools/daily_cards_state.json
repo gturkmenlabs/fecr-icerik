@@ -12,7 +12,8 @@
    "50:16": "2026-11-25",
    "55:13": "2026-11-21",
    "67:2": "2026-11-28",
-   "89:1-2": "2026-11-19"
+   "89:1-2": "2026-11-19",
+   "99:7-8": "2026-11-29"
   },
   "dua": {
    "14:40": "2026-11-19",
@@ -25,7 +26,8 @@
    "60:5": "2026-11-24",
    "7:23": "2026-11-18",
    "h:10947": "2026-11-20",
-   "h:5329": "2026-11-23"
+   "h:5329": "2026-11-23",
+   "h:5491": "2026-11-29"
   },
   "fotograf": {
    "File:Agios Minas bay Chalkida Greece.jpg": "2026-11-21",
@@ -38,9 +40,11 @@
    "File:Desenka meadow 2016 G3.jpg": "2026-11-20",
    "File:Desenka meadow 2019 G2.jpg": "2026-11-22",
    "File:Desna river Vinn meadow 2019 G01.jpg": "2026-11-27",
+   "File:El Guamache Bay sunset.jpg": "2026-11-29",
    "File:El Guamache Bay, Margarita island.jpg": "2026-11-22",
    "File:Glattblatt-Aster (September 2025).jpg": "2026-11-20",
    "File:Honigbiene (Oktober 2023).jpg": "2026-11-26",
+   "File:ISS046-E-3699.JPG": "2026-11-29",
    "File:Juan Griego Sunset.jpg": "2026-11-18",
    "File:Khongoryn Els 08.jpg": "2026-11-24",
    "File:Khongoryn Els 10.jpg": "2026-11-21",
@@ -53,6 +57,7 @@
    "File:NASA’s Webb Reveals Cosmic Cliffs, Glittering Landscape of Star Birth.jpg": "2026-11-23",
    "File:Parc du réservoir Beaudet.jpg": "2026-11-28",
    "File:Quill-shaped cirrus cloud.jpg": "2026-11-20",
+   "File:Skull Rock and the Milky Way shot 1 (35703879576).jpg": "2026-11-29",
    "File:Sunset backlight of dates.jpg": "2026-11-25",
    "File:Sunset from Dresser Hill, Charlton MA 2026-05-10.jpg": "2026-11-28",
    "File:Sunset with tree 3.jpg": "2026-11-25",
@@ -72,6 +77,7 @@
    "5796": "2026-11-21",
    "5799": "2026-11-22",
    "5803": "2026-11-20",
+   "6405": "2026-11-29",
    "66272": "2026-11-23",
    "66511": "2026-11-28"
   }
@@ -81,52 +87,52 @@
    {
     "dosya": "Ayet/00-gunun-ayeti.jpg",
     "fotograf": {
-     "baslik": "File:Parc du réservoir Beaudet.jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Parc_du_r%C3%A9servoir_Beaudet.jpg/3840px-Parc_du_r%C3%A9servoir_Beaudet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "lisans": "cc0",
-     "lisans_adi": "CC0",
-     "ozgun_sha1": "6d73921fc920e875231fdf875d13bce92b06ce09",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Parc_du_r%C3%A9servoir_Beaudet.jpg",
-     "yazar": "Wilfredor"
+     "baslik": "File:Skull Rock and the Milky Way shot 1 (35703879576).jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Skull_Rock_and_the_Milky_Way_shot_1_%2835703879576%29.jpg/3840px-Skull_Rock_and_the_Milky_Way_shot_1_%2835703879576%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lisans": "pd",
+     "lisans_adi": "Public domain",
+     "ozgun_sha1": "9bf6faa4071079d7cfabb55b716d6a335849de09",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Skull_Rock_and_the_Milky_Way_shot_1_(35703879576).jpg",
+     "yazar": "Joshua Tree National Park"
     },
-    "kayit": "67:2",
+    "kayit": "99:7-8",
     "kaynak": "Arapça: Tanzil.net, Uthmani 1.1 (CC BY 3.0) · Meal: Rowwad Tercüme Merkezi, Türkçe 1.0.4 · QuranEnc.com",
-    "kunye": "Mülk Sûresi, 67:2",
+    "kunye": "Zilzâl Sûresi, 99:7-8",
     "tur": "ayet"
    },
    {
     "dosya": "Hadis/00-gunun-hadisi.jpg",
     "fotograf": {
-     "baslik": "File:Île d'Orléans 009.jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/%C3%8Ele_d%27Orl%C3%A9ans_009.jpg/3840px-%C3%8Ele_d%27Orl%C3%A9ans_009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "baslik": "File:El Guamache Bay sunset.jpg",
+     "indirilen": "https://upload.wikimedia.org/wikipedia/commons/4/41/El_Guamache_Bay_sunset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "lisans": "cc0",
      "lisans_adi": "CC0",
-     "ozgun_sha1": "d186fcdf226bb052b24152d1ae91cdd684ef6156",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:%C3%8Ele_d%27Orl%C3%A9ans_009.jpg",
+     "ozgun_sha1": "913b1969576d93e10e791e87ed440ffc83d5e67d",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:El_Guamache_Bay_sunset.jpg",
      "yazar": "Wilfredor"
     },
-    "kayit": "hadeethenc:66511",
-    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/66511",
-    "kunye": "Sahih Hadis · Muhaddislerin iki imamı Ebû Abdullah Muhammed b. İsmail b. İbrahim b. el-Muğîre b. Berdizbeh el-Buhârî ve Ebû'l-Hüseyn Müslim b. el-Haccâc b. Müslim el-Kuşeyrî en-Nîsâbûrî, bunu -telif edilmiş kitapla",
+    "kayit": "hadeethenc:6405",
+    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/6405",
+    "kunye": "Sahih Hadis · Muttefekun Aleyh",
     "tur": "hadis"
    },
    {
     "dosya": "Dua/00-gunun-duasi.jpg",
     "fotograf": {
-     "baslik": "File:Sunset from Dresser Hill, Charlton MA 2026-05-10.jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Sunset_from_Dresser_Hill%2C_Charlton_MA_2026-05-10.jpg/3840px-Sunset_from_Dresser_Hill%2C_Charlton_MA_2026-05-10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "lisans": "cc0",
-     "lisans_adi": "CC0",
-     "ozgun_sha1": "93b873ad18e68afc9b0d54fb7a18177dfefcc995",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Sunset_from_Dresser_Hill,_Charlton_MA_2026-05-10.jpg",
-     "yazar": "Peter Cooper Jr."
+     "baslik": "File:ISS046-E-3699.JPG",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/ISS046-E-3699.JPG/3840px-ISS046-E-3699.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lisans": "pd",
+     "lisans_adi": "Public domain",
+     "ozgun_sha1": "3f5a7e0b3f02acf8549a3350ea2100e146faa4df",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:ISS046-E-3699.JPG",
+     "yazar": "Image courtesy of the Earth Science and Remote Sensing Unit, NASA Johnson Space Center"
     },
-    "kayit": "2:127",
-    "kaynak": "Arapça: Tanzil.net, Uthmani 1.1 (CC BY 3.0) · Meal: Rowwad Tercüme Merkezi, Türkçe 1.0.4 · QuranEnc.com",
-    "kunye": "Bakara Sûresi, 2:127",
+    "kayit": "hadeethenc:5491",
+    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/5491",
+    "kunye": "Sahih Hadis · Ahmed rivayet etmiştir",
     "tur": "dua"
    }
   ],
-  "tarih": "2026-11-28"
+  "tarih": "2026-11-29"
  }
 }
