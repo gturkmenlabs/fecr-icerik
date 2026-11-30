@@ -8,6 +8,7 @@
    "25:63": "2026-11-22",
    "35:15": "2026-11-26",
    "39:10": "2026-11-23",
+   "40:60": "2026-11-30",
    "49:10": "2026-11-27",
    "50:16": "2026-11-25",
    "55:13": "2026-11-21",
@@ -26,6 +27,7 @@
    "60:5": "2026-11-24",
    "7:23": "2026-11-18",
    "h:10947": "2026-11-20",
+   "h:3518": "2026-11-30",
    "h:5329": "2026-11-23",
    "h:5491": "2026-11-29"
   },
@@ -42,6 +44,7 @@
    "File:Desna river Vinn meadow 2019 G01.jpg": "2026-11-27",
    "File:El Guamache Bay sunset.jpg": "2026-11-29",
    "File:El Guamache Bay, Margarita island.jpg": "2026-11-22",
+   "File:Firestorm of Star Birth in Galaxy Centaurus A.jpg": "2026-11-30",
    "File:Glattblatt-Aster (September 2025).jpg": "2026-11-20",
    "File:Honigbiene (Oktober 2023).jpg": "2026-11-26",
    "File:ISS046-E-3699.JPG": "2026-11-29",
@@ -58,6 +61,8 @@
    "File:Parc du réservoir Beaudet.jpg": "2026-11-28",
    "File:Quill-shaped cirrus cloud.jpg": "2026-11-20",
    "File:Skull Rock and the Milky Way shot 1 (35703879576).jpg": "2026-11-29",
+   "File:Skull Rock and the Milky Way shot 2 (34902821654).jpg": "2026-11-30",
+   "File:Stormy sunset clouds over Rome, Italy.jpg": "2026-11-30",
    "File:Sunset backlight of dates.jpg": "2026-11-25",
    "File:Sunset from Dresser Hill, Charlton MA 2026-05-10.jpg": "2026-11-28",
    "File:Sunset with tree 3.jpg": "2026-11-25",
@@ -77,6 +82,7 @@
    "5796": "2026-11-21",
    "5799": "2026-11-22",
    "5803": "2026-11-20",
+   "5866": "2026-11-30",
    "6405": "2026-11-29",
    "66272": "2026-11-23",
    "66511": "2026-11-28"
@@ -87,52 +93,52 @@
    {
     "dosya": "Ayet/00-gunun-ayeti.jpg",
     "fotograf": {
-     "baslik": "File:Skull Rock and the Milky Way shot 1 (35703879576).jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Skull_Rock_and_the_Milky_Way_shot_1_%2835703879576%29.jpg/3840px-Skull_Rock_and_the_Milky_Way_shot_1_%2835703879576%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "lisans": "pd",
-     "lisans_adi": "Public domain",
-     "ozgun_sha1": "9bf6faa4071079d7cfabb55b716d6a335849de09",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Skull_Rock_and_the_Milky_Way_shot_1_(35703879576).jpg",
-     "yazar": "Joshua Tree National Park"
+     "baslik": "File:Stormy sunset clouds over Rome, Italy.jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Stormy_sunset_clouds_over_Rome%2C_Italy.jpg/3840px-Stormy_sunset_clouds_over_Rome%2C_Italy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lisans": "cc0",
+     "lisans_adi": "CC0",
+     "ozgun_sha1": "2d7443b95fa06e709353d928d5d354e4788f6265",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Stormy_sunset_clouds_over_Rome,_Italy.jpg",
+     "yazar": "Jebulon"
     },
-    "kayit": "99:7-8",
+    "kayit": "40:60",
     "kaynak": "Arapça: Tanzil.net, Uthmani 1.1 (CC BY 3.0) · Meal: Rowwad Tercüme Merkezi, Türkçe 1.0.4 · QuranEnc.com",
-    "kunye": "Zilzâl Sûresi, 99:7-8",
+    "kunye": "Mü’min Sûresi, 40:60",
     "tur": "ayet"
    },
    {
     "dosya": "Hadis/00-gunun-hadisi.jpg",
     "fotograf": {
-     "baslik": "File:El Guamache Bay sunset.jpg",
-     "indirilen": "https://upload.wikimedia.org/wikipedia/commons/4/41/El_Guamache_Bay_sunset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "lisans": "cc0",
-     "lisans_adi": "CC0",
-     "ozgun_sha1": "913b1969576d93e10e791e87ed440ffc83d5e67d",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:El_Guamache_Bay_sunset.jpg",
-     "yazar": "Wilfredor"
+     "baslik": "File:Firestorm of Star Birth in Galaxy Centaurus A.jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Firestorm_of_Star_Birth_in_Galaxy_Centaurus_A.jpg/3840px-Firestorm_of_Star_Birth_in_Galaxy_Centaurus_A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lisans": "pd",
+     "lisans_adi": "Public domain",
+     "ozgun_sha1": "983897a43afe10ad3d3e33d3586bcaf375745391",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Firestorm_of_Star_Birth_in_Galaxy_Centaurus_A.jpg",
+     "yazar": "NASA; uploaded by User:Dipankan001 ."
     },
-    "kayit": "hadeethenc:6405",
-    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/6405",
-    "kunye": "Sahih Hadis · Muttefekun Aleyh",
+    "kayit": "hadeethenc:5866",
+    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/5866",
+    "kunye": "Sahih Hadis · Muttefekun aleyh",
     "tur": "hadis"
    },
    {
     "dosya": "Dua/00-gunun-duasi.jpg",
     "fotograf": {
-     "baslik": "File:ISS046-E-3699.JPG",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/ISS046-E-3699.JPG/3840px-ISS046-E-3699.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "baslik": "File:Skull Rock and the Milky Way shot 2 (34902821654).jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Skull_Rock_and_the_Milky_Way_shot_2_%2834902821654%29.jpg/3840px-Skull_Rock_and_the_Milky_Way_shot_2_%2834902821654%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "lisans": "pd",
      "lisans_adi": "Public domain",
-     "ozgun_sha1": "3f5a7e0b3f02acf8549a3350ea2100e146faa4df",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:ISS046-E-3699.JPG",
-     "yazar": "Image courtesy of the Earth Science and Remote Sensing Unit, NASA Johnson Space Center"
+     "ozgun_sha1": "fa91a15fccd33234132dfe876daf146246e8fd64",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Skull_Rock_and_the_Milky_Way_shot_2_(34902821654).jpg",
+     "yazar": "Joshua Tree National Park"
     },
-    "kayit": "hadeethenc:5491",
-    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/5491",
-    "kunye": "Sahih Hadis · Ahmed rivayet etmiştir",
+    "kayit": "hadeethenc:3518",
+    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/3518",
+    "kunye": "Sahih Hadis · Ebû Dâvûd, Nesâî ve Ahmed rivayet etmiştir",
     "tur": "dua"
    }
   ],
-  "tarih": "2026-11-29"
+  "tarih": "2026-11-30"
  }
 }
