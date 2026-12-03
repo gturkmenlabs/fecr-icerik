@@ -13,6 +13,7 @@
    "50:16": "2026-11-25",
    "51:56": "2026-12-02",
    "55:13": "2026-11-21",
+   "65:3": "2026-12-03",
    "67:2": "2026-11-28",
    "7:205": "2026-12-01",
    "89:1-2": "2026-11-19",
@@ -21,6 +22,7 @@
   "dua": {
    "14:40": "2026-11-19",
    "17:24": "2026-12-02",
+   "23:109": "2026-12-03",
    "23:29": "2026-11-27",
    "28:24": "2026-11-22",
    "2:127": "2026-11-28",
@@ -56,6 +58,7 @@
    "File:Juan Griego Sunset.jpg": "2026-11-18",
    "File:Khongoryn Els 08.jpg": "2026-11-24",
    "File:Khongoryn Els 10.jpg": "2026-11-21",
+   "File:Komargorod pond 2013 G5.jpg": "2026-12-03",
    "File:Kuznetsk Alatau 1.jpg": "2026-12-02",
    "File:Kyzylkum Desert in Uzbekistan.jpg": "2026-11-26",
    "File:Lever du 16 Juillet 2025.jpg": "2026-11-27",
@@ -72,12 +75,14 @@
    "File:Skull Rock and the Milky Way shot 1 (35703879576).jpg": "2026-11-29",
    "File:Skull Rock and the Milky Way shot 2 (34902821654).jpg": "2026-11-30",
    "File:Stormy sunset clouds over Rome, Italy.jpg": "2026-11-30",
+   "File:Sun lantern in misty willows.jpg": "2026-12-03",
    "File:Sunrise on Vereda del Lago.jpg": "2026-12-01",
    "File:Sunset backlight of dates.jpg": "2026-11-25",
    "File:Sunset from Dresser Hill, Charlton MA 2026-05-10.jpg": "2026-11-28",
    "File:Sunset with tree 3.jpg": "2026-11-25",
    "File:Un nuage au-dessus de Crévoux (Hautes-Alpes) proche cascades (mai 2021).jpg": "2026-11-27",
    "File:Utah Dunes Landscape - West Desert District.jpg": "2026-11-26",
+   "File:View in an easterly direction towards the Western Alps at the location of Grenoble.jpg": "2026-12-03",
    "File:Wadi rum desert.jpg": "2026-11-24",
    "File:Wetterspitzen (Stubaier Alpen).jpg": "2026-11-18",
    "File:Île d'Orléans 009.jpg": "2026-11-28"
@@ -94,6 +99,7 @@
    "5796": "2026-11-21",
    "5799": "2026-11-22",
    "5803": "2026-11-20",
+   "5840": "2026-12-03",
    "5866": "2026-11-30",
    "6405": "2026-11-29",
    "66272": "2026-11-23",
@@ -105,52 +111,52 @@
    {
     "dosya": "Ayet/00-gunun-ayeti.jpg",
     "fotograf": {
-     "baslik": "File:Kuznetsk Alatau 1.jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Kuznetsk_Alatau_1.jpg/3840px-Kuznetsk_Alatau_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "baslik": "File:Sun lantern in misty willows.jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Sun_lantern_in_misty_willows.jpg/1920px-Sun_lantern_in_misty_willows.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "lisans": "pd",
      "lisans_adi": "Public domain",
-     "ozgun_sha1": "daca404fe5ebaf6e07edb6c7682dd125ab09e16d",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Kuznetsk_Alatau_1.jpg",
-     "yazar": "Dmitry A. Mottl"
+     "ozgun_sha1": "97f8529242d640497c8ecb05eeae50e85d891dc3",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Sun_lantern_in_misty_willows.jpg",
+     "yazar": "W.carter"
     },
-    "kayit": "51:56",
+    "kayit": "65:3",
     "kaynak": "Arapça: Tanzil.net, Uthmani 1.1 (CC BY 3.0) · Meal: Rowwad Tercüme Merkezi, Türkçe 1.0.4 · QuranEnc.com",
-    "kunye": "Zâriyât Sûresi, 51:56",
+    "kunye": "Talâk Sûresi, 65:3",
     "tur": "ayet"
    },
    {
     "dosya": "Hadis/00-gunun-hadisi.jpg",
     "fotograf": {
-     "baslik": "File:Scuol-Motta Naluns, 15-09-2023. (actm.) 14.jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Scuol-Motta_Naluns%2C_15-09-2023._%28actm.%29_14.jpg/3840px-Scuol-Motta_Naluns%2C_15-09-2023._%28actm.%29_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "baslik": "File:View in an easterly direction towards the Western Alps at the location of Grenoble.jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/View_in_an_easterly_direction_towards_the_Western_Alps_at_the_location_of_Grenoble.jpg/3840px-View_in_an_easterly_direction_towards_the_Western_Alps_at_the_location_of_Grenoble.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "lisans": "cc0",
      "lisans_adi": "CC0",
-     "ozgun_sha1": "d012d53dc6eace738c39a1a82201d95599a5b4f1",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Scuol-Motta_Naluns,_15-09-2023._(actm.)_14.jpg",
-     "yazar": "Agnes Monkelbaan"
+     "ozgun_sha1": "5b9088a6dff2e5413f332149ecdb1d81bc8d08da",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:View_in_an_easterly_direction_towards_the_Western_Alps_at_the_location_of_Grenoble.jpg",
+     "yazar": "Dktue"
     },
-    "kayit": "hadeethenc:4302",
-    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/4302",
-    "kunye": "Tirmizî şöyle demiştir: Hasen bir hadistir · Tirmizî rivayet etmiştir",
+    "kayit": "hadeethenc:5840",
+    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/5840",
+    "kunye": "Hasen hadis · Tirmizî ve İbn Mâce rivayet etmiştir",
     "tur": "hadis"
    },
    {
     "dosya": "Dua/00-gunun-duasi.jpg",
     "fotograf": {
-     "baslik": "File:Milky Way over dunes in Great Sand Dunes National Park, Colorado, United States.jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Milky_Way_over_dunes_in_Great_Sand_Dunes_National_Park%2C_Colorado%2C_United_States.jpg/3840px-Milky_Way_over_dunes_in_Great_Sand_Dunes_National_Park%2C_Colorado%2C_United_States.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "baslik": "File:Komargorod pond 2013 G5.jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Komargorod_pond_2013_G5.jpg/3840px-Komargorod_pond_2013_G5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "lisans": "pd",
      "lisans_adi": "Public domain",
-     "ozgun_sha1": "102da4f63fa2500f4aac0e763bfcddd6f679b873",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Milky_Way_over_dunes_in_Great_Sand_Dunes_National_Park,_Colorado,_United_States.jpg",
-     "yazar": "NPS/Patrick Myers"
+     "ozgun_sha1": "c1bf5ab2cb1070278b6ae3abba4a4d174c7f1968",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Komargorod_pond_2013_G5.jpg",
+     "yazar": "George Chernilevsky"
     },
-    "kayit": "17:24",
+    "kayit": "23:109",
     "kaynak": "Arapça: Tanzil.net, Uthmani 1.1 (CC BY 3.0) · Meal: Rowwad Tercüme Merkezi, Türkçe 1.0.4 · QuranEnc.com",
-    "kunye": "İsrâ Sûresi, 17:24",
+    "kunye": "Mü’minûn Sûresi, 23:109",
     "tur": "dua"
    }
   ],
-  "tarih": "2026-12-02"
+  "tarih": "2026-12-03"
  }
 }
