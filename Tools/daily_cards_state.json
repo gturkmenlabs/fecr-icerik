@@ -4,6 +4,7 @@
   "ayet": {
    "103:1-3": "2026-11-18",
    "112:1-4": "2026-11-24",
+   "11:115": "2026-12-05",
    "14:7": "2026-11-20",
    "16:128": "2026-12-04",
    "25:63": "2026-11-22",
@@ -23,6 +24,7 @@
   "dua": {
    "14:40": "2026-11-19",
    "17:24": "2026-12-02",
+   "20:114": "2026-12-05",
    "23:109": "2026-12-03",
    "23:29": "2026-11-27",
    "26:83-85": "2026-12-04",
@@ -41,6 +43,7 @@
   },
   "fotograf": {
    "File:Agios Minas bay Chalkida Greece.jpg": "2026-11-21",
+   "File:Atardecer en Selva del Estado Anzoategui en Chaguaramal.jpg": "2026-12-05",
    "File:Backlit Margarita Island Sunset in Las Guevaras, Venezuela CaptureNX2.jpg": "2026-11-19",
    "File:Bayanzag 02.jpg": "2026-11-19",
    "File:Bayanzag 07.jpg": "2026-11-18",
@@ -61,10 +64,12 @@
    "File:Juan Griego Sunset.jpg": "2026-11-18",
    "File:Khongoryn Els 08.jpg": "2026-11-24",
    "File:Khongoryn Els 10.jpg": "2026-11-21",
+   "File:Komargorod pond 2013 G3.jpg": "2026-12-05",
    "File:Komargorod pond 2013 G5.jpg": "2026-12-03",
    "File:Kuznetsk Alatau 1.jpg": "2026-12-02",
    "File:Kyzylkum Desert in Uzbekistan.jpg": "2026-11-26",
    "File:Lever du 16 Juillet 2025.jpg": "2026-11-27",
+   "File:Marmolada, Italy.jpg": "2026-12-05",
    "File:Milky Way Galaxy of Joshua Tree (18202055872).jpg": "2026-11-19",
    "File:Milky Way IR Spitzer.jpg": "2026-11-21",
    "File:Milky Way over dunes in Great Sand Dunes National Park, Colorado, United States.jpg": "2026-12-02",
@@ -94,6 +99,7 @@
   },
   "hadis": {
    "3074": "2026-11-18",
+   "3083": "2026-12-05",
    "4302": "2026-12-02",
    "4961": "2026-12-01",
    "5344": "2026-11-24",
@@ -117,52 +123,52 @@
    {
     "dosya": "Ayet/00-gunun-ayeti.jpg",
     "fotograf": {
-     "baslik": "File:Flying bird.jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Flying_bird.jpg/3840px-Flying_bird.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "baslik": "File:Komargorod pond 2013 G3.jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Komargorod_pond_2013_G3.jpg/3840px-Komargorod_pond_2013_G3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "lisans": "pd",
      "lisans_adi": "Public domain",
-     "ozgun_sha1": "29cd4c988508b4cbfca52b3954ec57025272cabd",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Flying_bird.jpg",
-     "yazar": "kallerna"
+     "ozgun_sha1": "af0d20dda40aea2249c01fe63bf89e65103651e1",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Komargorod_pond_2013_G3.jpg",
+     "yazar": "George Chernilevsky"
     },
-    "kayit": "16:128",
+    "kayit": "11:115",
     "kaynak": "Arapça: Tanzil.net, Uthmani 1.1 (CC BY 3.0) · Meal: Rowwad Tercüme Merkezi, Türkçe 1.0.4 · QuranEnc.com",
-    "kunye": "Nahl Sûresi, 16:128",
+    "kunye": "Hûd Sûresi, 11:115",
     "tur": "ayet"
    },
    {
     "dosya": "Hadis/00-gunun-hadisi.jpg",
     "fotograf": {
-     "baslik": "File:Nuages à Saint-Maurice-de-Beynost le 2019-07-08.jpg",
-     "indirilen": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Nuages_%C3%A0_Saint-Maurice-de-Beynost_le_2019-07-08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "baslik": "File:Atardecer en Selva del Estado Anzoategui en Chaguaramal.jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Atardecer_en_Selva_del_Estado_Anzoategui_en_Chaguaramal.jpg/3840px-Atardecer_en_Selva_del_Estado_Anzoategui_en_Chaguaramal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "lisans": "cc0",
      "lisans_adi": "CC0",
-     "ozgun_sha1": "d300b15aa138d3f735d99ae98ed930f6c99b7b76",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Nuages_%C3%A0_Saint-Maurice-de-Beynost_le_2019-07-08.jpg",
-     "yazar": "Benoît Prieur"
+     "ozgun_sha1": "ae00ae4306cbe824f229a4f46d4a1e5505e60a47",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Atardecer_en_Selva_del_Estado_Anzoategui_en_Chaguaramal.jpg",
+     "yazar": "Wilfredo Rodríguez (Wilfredor)"
     },
-    "kayit": "hadeethenc:5361",
-    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/5361",
-    "kunye": "Hasen li-gayrihî · Tirmizî rivayet etmiştir",
+    "kayit": "hadeethenc:3083",
+    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/3083",
+    "kunye": "Sahih Hadis · Tirmizî rivayet etmiştir - Ebû Dâvûd rivayet etmiştir - Ahmed rivayet etmiştir",
     "tur": "hadis"
    },
    {
     "dosya": "Dua/00-gunun-duasi.jpg",
     "fotograf": {
-     "baslik": "File:Scuol-Motta Naluns, 15-09-2023. (actm.) 01.jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Scuol-Motta_Naluns%2C_15-09-2023._%28actm.%29_01.jpg/3840px-Scuol-Motta_Naluns%2C_15-09-2023._%28actm.%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "baslik": "File:Marmolada, Italy.jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Marmolada%2C_Italy.jpg/3840px-Marmolada%2C_Italy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "lisans": "cc0",
      "lisans_adi": "CC0",
-     "ozgun_sha1": "61c24e20344512344ae67549e866e9cbc6b4d43b",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Scuol-Motta_Naluns,_15-09-2023._(actm.)_01.jpg",
-     "yazar": "Agnes Monkelbaan"
+     "ozgun_sha1": "d557c8ec714758c85a11a65500841762da3af891",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Marmolada,_Italy.jpg",
+     "yazar": "Marco Bonomo"
     },
-    "kayit": "26:83-85",
+    "kayit": "20:114",
     "kaynak": "Arapça: Tanzil.net, Uthmani 1.1 (CC BY 3.0) · Meal: Rowwad Tercüme Merkezi, Türkçe 1.0.4 · QuranEnc.com",
-    "kunye": "Şuarâ Sûresi, 26:83-85",
+    "kunye": "Tâ-Hâ Sûresi, 20:114",
     "tur": "dua"
    }
   ],
-  "tarih": "2026-12-04"
+  "tarih": "2026-12-05"
  }
 }
