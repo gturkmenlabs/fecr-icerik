@@ -11,8 +11,8 @@
   {
    "download_url": "https://raw.githubusercontent.com/gturkmenlabs/fecr-icerik/main/Ayet/00-gunun-ayeti.jpg",
    "name": "00-gunun-ayeti.jpg",
-   "sha": "5109694d8902a9b2e1e7c9b8a7136c72a4a8468a",
-   "size": 506848,
+   "sha": "6230f82566c7abbbb8f9899390a1ce54b58616e2",
+   "size": 659571,
    "type": "file"
   }
  ],
@@ -36,8 +36,8 @@
   {
    "download_url": "https://raw.githubusercontent.com/gturkmenlabs/fecr-icerik/main/Dua/00-gunun-duasi.jpg",
    "name": "00-gunun-duasi.jpg",
-   "sha": "30f85bacf70d1799bf4938a5777328aaacce703f",
-   "size": 515319,
+   "sha": "a59d2b6b6e7e4d44584aa534dca98c945d75b719",
+   "size": 444403,
    "type": "file"
   }
  ],
@@ -52,8 +52,8 @@
   {
    "download_url": "https://raw.githubusercontent.com/gturkmenlabs/fecr-icerik/main/Hadis/00-gunun-hadisi.jpg",
    "name": "00-gunun-hadisi.jpg",
-   "sha": "8579286ea1abd46cf05254fadeb31b19ae516419",
-   "size": 318006,
+   "sha": "3f231217e78d33ab817c18f305ecd77f35eba870",
+   "size": 341550,
    "type": "file"
   }
  ],
@@ -132,8 +132,8 @@
   {
    "download_url": "https://raw.githubusercontent.com/gturkmenlabs/fecr-icerik/main/Tools/daily_cards_state.json",
    "name": "daily_cards_state.json",
-   "sha": "56e8ff2037acf7891ee37c38e7abe07540361f5e",
-   "size": 7475,
+   "sha": "c58da92721a9286fab5e1e1f5e60e947f014431d",
+   "size": 7679,
    "type": "file"
   },
   {
