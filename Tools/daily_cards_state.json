@@ -8,6 +8,7 @@
    "14:7": "2026-11-20",
    "16:128": "2026-12-04",
    "25:63": "2026-11-22",
+   "2:153": "2026-12-06",
    "35:15": "2026-11-26",
    "39:10": "2026-11-23",
    "40:60": "2026-11-30",
@@ -25,6 +26,7 @@
    "14:40": "2026-11-19",
    "17:24": "2026-12-02",
    "20:114": "2026-12-05",
+   "21:89": "2026-12-06",
    "23:109": "2026-12-03",
    "23:29": "2026-11-27",
    "26:83-85": "2026-12-04",
@@ -68,7 +70,9 @@
    "File:Komargorod pond 2013 G5.jpg": "2026-12-03",
    "File:Kuznetsk Alatau 1.jpg": "2026-12-02",
    "File:Kyzylkum Desert in Uzbekistan.jpg": "2026-11-26",
+   "File:Las Guevaras Sunset, Margarita Island.jpg": "2026-12-06",
    "File:Lever du 16 Juillet 2025.jpg": "2026-11-27",
+   "File:Main Range Track, Kosciuszko National Park 12.jpg": "2026-12-06",
    "File:Marmolada, Italy.jpg": "2026-12-05",
    "File:Milky Way Galaxy of Joshua Tree (18202055872).jpg": "2026-11-19",
    "File:Milky Way IR Spitzer.jpg": "2026-11-21",
@@ -90,6 +94,7 @@
    "File:Sunset backlight of dates.jpg": "2026-11-25",
    "File:Sunset from Dresser Hill, Charlton MA 2026-05-10.jpg": "2026-11-28",
    "File:Sunset with tree 3.jpg": "2026-11-25",
+   "File:Sunset with tree.jpg": "2026-12-06",
    "File:Un nuage au-dessus de Crévoux (Hautes-Alpes) proche cascades (mai 2021).jpg": "2026-11-27",
    "File:Utah Dunes Landscape - West Desert District.jpg": "2026-11-26",
    "File:View in an easterly direction towards the Western Alps at the location of Grenoble.jpg": "2026-12-03",
@@ -103,6 +108,7 @@
    "4302": "2026-12-02",
    "4961": "2026-12-01",
    "5344": "2026-11-24",
+   "5348": "2026-12-06",
    "5361": "2026-12-04",
    "5435": "2026-11-19",
    "5449": "2026-11-26",
@@ -123,52 +129,52 @@
    {
     "dosya": "Ayet/00-gunun-ayeti.jpg",
     "fotograf": {
-     "baslik": "File:Komargorod pond 2013 G3.jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Komargorod_pond_2013_G3.jpg/3840px-Komargorod_pond_2013_G3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "baslik": "File:Sunset with tree.jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Sunset_with_tree.jpg/1920px-Sunset_with_tree.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "lisans": "pd",
      "lisans_adi": "Public domain",
-     "ozgun_sha1": "af0d20dda40aea2249c01fe63bf89e65103651e1",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Komargorod_pond_2013_G3.jpg",
-     "yazar": "George Chernilevsky"
+     "ozgun_sha1": "ba0270a17ff36a64417a841d0aaa083d08dc09dd",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Sunset_with_tree.jpg",
+     "yazar": "W.carter"
     },
-    "kayit": "11:115",
+    "kayit": "2:153",
     "kaynak": "Arapça: Tanzil.net, Uthmani 1.1 (CC BY 3.0) · Meal: Rowwad Tercüme Merkezi, Türkçe 1.0.4 · QuranEnc.com",
-    "kunye": "Hûd Sûresi, 11:115",
+    "kunye": "Bakara Sûresi, 2:153",
     "tur": "ayet"
    },
    {
     "dosya": "Hadis/00-gunun-hadisi.jpg",
     "fotograf": {
-     "baslik": "File:Atardecer en Selva del Estado Anzoategui en Chaguaramal.jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Atardecer_en_Selva_del_Estado_Anzoategui_en_Chaguaramal.jpg/3840px-Atardecer_en_Selva_del_Estado_Anzoategui_en_Chaguaramal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "baslik": "File:Las Guevaras Sunset, Margarita Island.jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Las_Guevaras_Sunset%2C_Margarita_Island.jpg/3840px-Las_Guevaras_Sunset%2C_Margarita_Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "lisans": "cc0",
      "lisans_adi": "CC0",
-     "ozgun_sha1": "ae00ae4306cbe824f229a4f46d4a1e5505e60a47",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Atardecer_en_Selva_del_Estado_Anzoategui_en_Chaguaramal.jpg",
+     "ozgun_sha1": "e7d252346074ffec78c49f64bb79c43403a97ad7",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Las_Guevaras_Sunset,_Margarita_Island.jpg",
      "yazar": "Wilfredo Rodríguez (Wilfredor)"
     },
-    "kayit": "hadeethenc:3083",
-    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/3083",
-    "kunye": "Sahih Hadis · Tirmizî rivayet etmiştir - Ebû Dâvûd rivayet etmiştir - Ahmed rivayet etmiştir",
+    "kayit": "hadeethenc:5348",
+    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/5348",
+    "kunye": "Sahih Hadis · Müslim rivayet etmiştir",
     "tur": "hadis"
    },
    {
     "dosya": "Dua/00-gunun-duasi.jpg",
     "fotograf": {
-     "baslik": "File:Marmolada, Italy.jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Marmolada%2C_Italy.jpg/3840px-Marmolada%2C_Italy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "baslik": "File:Main Range Track, Kosciuszko National Park 12.jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Main_Range_Track%2C_Kosciuszko_National_Park_12.jpg/3840px-Main_Range_Track%2C_Kosciuszko_National_Park_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "lisans": "cc0",
      "lisans_adi": "CC0",
-     "ozgun_sha1": "d557c8ec714758c85a11a65500841762da3af891",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Marmolada,_Italy.jpg",
-     "yazar": "Marco Bonomo"
+     "ozgun_sha1": "1a0e976df6f5dd8a101708cbb92f2f93990b2fe1",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Main_Range_Track,_Kosciuszko_National_Park_12.jpg",
+     "yazar": "Dhx1"
     },
-    "kayit": "20:114",
+    "kayit": "21:89",
     "kaynak": "Arapça: Tanzil.net, Uthmani 1.1 (CC BY 3.0) · Meal: Rowwad Tercüme Merkezi, Türkçe 1.0.4 · QuranEnc.com",
-    "kunye": "Tâ-Hâ Sûresi, 20:114",
+    "kunye": "Enbiyâ Sûresi, 21:89",
     "tur": "dua"
    }
   ],
-  "tarih": "2026-12-05"
+  "tarih": "2026-12-06"
  }
 }
