@@ -19,12 +19,14 @@
    "65:3": "2026-12-03",
    "67:2": "2026-11-28",
    "7:205": "2026-12-01",
+   "7:56": "2026-12-07",
    "89:1-2": "2026-11-19",
    "99:7-8": "2026-11-29"
   },
   "dua": {
    "14:40": "2026-11-19",
    "17:24": "2026-12-02",
+   "17:80": "2026-12-07",
    "20:114": "2026-12-05",
    "21:89": "2026-12-06",
    "23:109": "2026-12-03",
@@ -48,11 +50,13 @@
    "File:Atardecer en Selva del Estado Anzoategui en Chaguaramal.jpg": "2026-12-05",
    "File:Backlit Margarita Island Sunset in Las Guevaras, Venezuela CaptureNX2.jpg": "2026-11-19",
    "File:Bayanzag 02.jpg": "2026-11-19",
+   "File:Bayanzag 03.jpg": "2026-12-07",
    "File:Bayanzag 07.jpg": "2026-11-18",
    "File:Bayanzag 10.jpg": "2026-11-22",
    "File:Blankenburg, Luisenburg (Mai 2023).jpg": "2026-11-24",
    "File:Camel at Khongoryn Els 01.jpg": "2026-11-25",
    "File:Camels in Gobi Desert 01.jpg": "2026-12-01",
+   "File:Center of the Milky Way Galaxy IV – Composite.jpg": "2026-12-07",
    "File:Desenka meadow 2016 G3.jpg": "2026-11-20",
    "File:Desenka meadow 2019 G2.jpg": "2026-11-22",
    "File:Desna river Vinn meadow 2019 G01.jpg": "2026-11-27",
@@ -84,6 +88,7 @@
    "File:Nuages à Saint-Maurice-de-Beynost le 2019-07-08.jpg": "2026-12-04",
    "File:Parc du réservoir Beaudet.jpg": "2026-11-28",
    "File:Quill-shaped cirrus cloud.jpg": "2026-11-20",
+   "File:Rainier20200906.jpg": "2026-12-07",
    "File:Scuol-Motta Naluns, 15-09-2023. (actm.) 01.jpg": "2026-12-04",
    "File:Scuol-Motta Naluns, 15-09-2023. (actm.) 14.jpg": "2026-12-02",
    "File:Skull Rock and the Milky Way shot 1 (35703879576).jpg": "2026-11-29",
@@ -110,6 +115,7 @@
    "5344": "2026-11-24",
    "5348": "2026-12-06",
    "5361": "2026-12-04",
+   "5371": "2026-12-07",
    "5435": "2026-11-19",
    "5449": "2026-11-26",
    "5510": "2026-11-27",
@@ -129,52 +135,52 @@
    {
     "dosya": "Ayet/00-gunun-ayeti.jpg",
     "fotograf": {
-     "baslik": "File:Sunset with tree.jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Sunset_with_tree.jpg/1920px-Sunset_with_tree.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "lisans": "pd",
-     "lisans_adi": "Public domain",
-     "ozgun_sha1": "ba0270a17ff36a64417a841d0aaa083d08dc09dd",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Sunset_with_tree.jpg",
-     "yazar": "W.carter"
+     "baslik": "File:Bayanzag 03.jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bayanzag_03.jpg/3840px-Bayanzag_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lisans": "cc0",
+     "lisans_adi": "CC0",
+     "ozgun_sha1": "95981a5b34d1623fbae224d3a5504c13dcbec59b",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Bayanzag_03.jpg",
+     "yazar": "Bernard Gagnon"
     },
-    "kayit": "2:153",
+    "kayit": "7:56",
     "kaynak": "Arapça: Tanzil.net, Uthmani 1.1 (CC BY 3.0) · Meal: Rowwad Tercüme Merkezi, Türkçe 1.0.4 · QuranEnc.com",
-    "kunye": "Bakara Sûresi, 2:153",
+    "kunye": "A‘râf Sûresi, 7:56",
     "tur": "ayet"
    },
    {
     "dosya": "Hadis/00-gunun-hadisi.jpg",
     "fotograf": {
-     "baslik": "File:Las Guevaras Sunset, Margarita Island.jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Las_Guevaras_Sunset%2C_Margarita_Island.jpg/3840px-Las_Guevaras_Sunset%2C_Margarita_Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "lisans": "cc0",
-     "lisans_adi": "CC0",
-     "ozgun_sha1": "e7d252346074ffec78c49f64bb79c43403a97ad7",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Las_Guevaras_Sunset,_Margarita_Island.jpg",
-     "yazar": "Wilfredo Rodríguez (Wilfredor)"
+     "baslik": "File:Center of the Milky Way Galaxy IV – Composite.jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg/3840px-Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lisans": "pd",
+     "lisans_adi": "Public domain",
+     "ozgun_sha1": "d750b324fe8e69ffb597f1ccad5d2d142afcb200",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg",
+     "yazar": "NASA/JPL-Caltech/ESA/CXC/STScI"
     },
-    "kayit": "hadeethenc:5348",
-    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/5348",
-    "kunye": "Sahih Hadis · Müslim rivayet etmiştir",
+    "kayit": "hadeethenc:5371",
+    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/5371",
+    "kunye": "Sahih Hadis · Ebû Dâvûd ve Tirmizî rivayet etmiştir",
     "tur": "hadis"
    },
    {
     "dosya": "Dua/00-gunun-duasi.jpg",
     "fotograf": {
-     "baslik": "File:Main Range Track, Kosciuszko National Park 12.jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Main_Range_Track%2C_Kosciuszko_National_Park_12.jpg/3840px-Main_Range_Track%2C_Kosciuszko_National_Park_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "baslik": "File:Rainier20200906.jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Rainier20200906.jpg/3840px-Rainier20200906.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "lisans": "cc0",
      "lisans_adi": "CC0",
-     "ozgun_sha1": "1a0e976df6f5dd8a101708cbb92f2f93990b2fe1",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Main_Range_Track,_Kosciuszko_National_Park_12.jpg",
-     "yazar": "Dhx1"
+     "ozgun_sha1": "5874a98532703f71532ca258763865b3b8aaefe9",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Rainier20200906.jpg",
+     "yazar": "Caleb Riston"
     },
-    "kayit": "21:89",
+    "kayit": "17:80",
     "kaynak": "Arapça: Tanzil.net, Uthmani 1.1 (CC BY 3.0) · Meal: Rowwad Tercüme Merkezi, Türkçe 1.0.4 · QuranEnc.com",
-    "kunye": "Enbiyâ Sûresi, 21:89",
+    "kunye": "İsrâ Sûresi, 17:80",
     "tur": "dua"
    }
   ],
-  "tarih": "2026-12-06"
+  "tarih": "2026-12-07"
  }
 }
