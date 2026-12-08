@@ -21,6 +21,7 @@
    "7:205": "2026-12-01",
    "7:56": "2026-12-07",
    "89:1-2": "2026-11-19",
+   "94:5-6": "2026-12-08",
    "99:7-8": "2026-11-29"
   },
   "dua": {
@@ -34,6 +35,7 @@
    "26:83-85": "2026-12-04",
    "28:24": "2026-11-22",
    "2:127": "2026-11-28",
+   "2:201": "2026-12-08",
    "3:16": "2026-11-26",
    "3:38": "2026-12-01",
    "3:53": "2026-11-21",
@@ -67,6 +69,7 @@
    "File:Glattblatt-Aster (September 2025).jpg": "2026-11-20",
    "File:Honigbiene (Oktober 2023).jpg": "2026-11-26",
    "File:ISS046-E-3699.JPG": "2026-11-29",
+   "File:Iceberg in North Star Bay, Greenland.jpg": "2026-12-08",
    "File:Juan Griego Sunset.jpg": "2026-11-18",
    "File:Khongoryn Els 08.jpg": "2026-11-24",
    "File:Khongoryn Els 10.jpg": "2026-11-21",
@@ -89,6 +92,7 @@
    "File:Parc du réservoir Beaudet.jpg": "2026-11-28",
    "File:Quill-shaped cirrus cloud.jpg": "2026-11-20",
    "File:Rainier20200906.jpg": "2026-12-07",
+   "File:San Juan Valley.jpg": "2026-12-08",
    "File:Scuol-Motta Naluns, 15-09-2023. (actm.) 01.jpg": "2026-12-04",
    "File:Scuol-Motta Naluns, 15-09-2023. (actm.) 14.jpg": "2026-12-02",
    "File:Skull Rock and the Milky Way shot 1 (35703879576).jpg": "2026-11-29",
@@ -104,6 +108,7 @@
    "File:Utah Dunes Landscape - West Desert District.jpg": "2026-11-26",
    "File:View in an easterly direction towards the Western Alps at the location of Grenoble.jpg": "2026-12-03",
    "File:Wadi rum desert.jpg": "2026-11-24",
+   "File:Waxing half moon over Brofjorden 1.jpg": "2026-12-08",
    "File:Wetterspitzen (Stubaier Alpen).jpg": "2026-11-18",
    "File:Île d'Orléans 009.jpg": "2026-11-28"
   },
@@ -111,6 +116,7 @@
    "3074": "2026-11-18",
    "3083": "2026-12-05",
    "4302": "2026-12-02",
+   "4308": "2026-12-08",
    "4961": "2026-12-01",
    "5344": "2026-11-24",
    "5348": "2026-12-06",
@@ -135,52 +141,52 @@
    {
     "dosya": "Ayet/00-gunun-ayeti.jpg",
     "fotograf": {
-     "baslik": "File:Bayanzag 03.jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bayanzag_03.jpg/3840px-Bayanzag_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "baslik": "File:San Juan Valley.jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/San_Juan_Valley.jpg/3840px-San_Juan_Valley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "lisans": "cc0",
      "lisans_adi": "CC0",
-     "ozgun_sha1": "95981a5b34d1623fbae224d3a5504c13dcbec59b",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Bayanzag_03.jpg",
-     "yazar": "Bernard Gagnon"
+     "ozgun_sha1": "ec046cc64d09ea73472dec6514b0f6f4e3b0ef38",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:San_Juan_Valley.jpg",
+     "yazar": "Wilfredo Rodríguez (Wilfredor)"
     },
-    "kayit": "7:56",
+    "kayit": "94:5-6",
     "kaynak": "Arapça: Tanzil.net, Uthmani 1.1 (CC BY 3.0) · Meal: Rowwad Tercüme Merkezi, Türkçe 1.0.4 · QuranEnc.com",
-    "kunye": "A‘râf Sûresi, 7:56",
+    "kunye": "İnşirâh Sûresi, 94:5-6",
     "tur": "ayet"
    },
    {
     "dosya": "Hadis/00-gunun-hadisi.jpg",
     "fotograf": {
-     "baslik": "File:Center of the Milky Way Galaxy IV – Composite.jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg/3840px-Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "lisans": "pd",
-     "lisans_adi": "Public domain",
-     "ozgun_sha1": "d750b324fe8e69ffb597f1ccad5d2d142afcb200",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg",
-     "yazar": "NASA/JPL-Caltech/ESA/CXC/STScI"
+     "baslik": "File:Waxing half moon over Brofjorden 1.jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Waxing_half_moon_over_Brofjorden_1.jpg/3840px-Waxing_half_moon_over_Brofjorden_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lisans": "cc0",
+     "lisans_adi": "CC0",
+     "ozgun_sha1": "81ba96a4e6157c4a1545ba965cc4ad9b13de9a76",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Waxing_half_moon_over_Brofjorden_1.jpg",
+     "yazar": "W.carter"
     },
-    "kayit": "hadeethenc:5371",
-    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/5371",
-    "kunye": "Sahih Hadis · Ebû Dâvûd ve Tirmizî rivayet etmiştir",
+    "kayit": "hadeethenc:4308",
+    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/4308",
+    "kunye": "Sahih Hadis · Müslim rivayet etmiştir",
     "tur": "hadis"
    },
    {
     "dosya": "Dua/00-gunun-duasi.jpg",
     "fotograf": {
-     "baslik": "File:Rainier20200906.jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Rainier20200906.jpg/3840px-Rainier20200906.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "lisans": "cc0",
-     "lisans_adi": "CC0",
-     "ozgun_sha1": "5874a98532703f71532ca258763865b3b8aaefe9",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Rainier20200906.jpg",
-     "yazar": "Caleb Riston"
+     "baslik": "File:Iceberg in North Star Bay, Greenland.jpg",
+     "indirilen": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Iceberg_in_North_Star_Bay%2C_Greenland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "lisans": "pd",
+     "lisans_adi": "Public domain",
+     "ozgun_sha1": "106a22be138274384eefad317b08d84f743f7673",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Iceberg_in_North_Star_Bay,_Greenland.jpg",
+     "yazar": "Jeremy Harbeck"
     },
-    "kayit": "17:80",
+    "kayit": "2:201",
     "kaynak": "Arapça: Tanzil.net, Uthmani 1.1 (CC BY 3.0) · Meal: Rowwad Tercüme Merkezi, Türkçe 1.0.4 · QuranEnc.com",
-    "kunye": "İsrâ Sûresi, 17:80",
+    "kunye": "Bakara Sûresi, 2:201",
     "tur": "dua"
    }
   ],
-  "tarih": "2026-12-07"
+  "tarih": "2026-12-08"
  }
 }
