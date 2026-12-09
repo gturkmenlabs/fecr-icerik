@@ -22,6 +22,7 @@
    "7:56": "2026-12-07",
    "89:1-2": "2026-11-19",
    "94:5-6": "2026-12-08",
+   "94:7-8": "2026-12-09",
    "99:7-8": "2026-11-29"
   },
   "dua": {
@@ -40,6 +41,7 @@
    "3:38": "2026-12-01",
    "3:53": "2026-11-21",
    "3:8": "2026-11-25",
+   "59:10": "2026-12-09",
    "60:5": "2026-11-24",
    "7:23": "2026-11-18",
    "h:10947": "2026-11-20",
@@ -70,7 +72,7 @@
    "File:Honigbiene (Oktober 2023).jpg": "2026-11-26",
    "File:ISS046-E-3699.JPG": "2026-11-29",
    "File:Iceberg in North Star Bay, Greenland.jpg": "2026-12-08",
-   "File:Juan Griego Sunset.jpg": "2026-11-18",
+   "File:Juan Griego Sunset.jpg": "2026-12-09",
    "File:Khongoryn Els 08.jpg": "2026-11-24",
    "File:Khongoryn Els 10.jpg": "2026-11-21",
    "File:Komargorod pond 2013 G3.jpg": "2026-12-05",
@@ -78,6 +80,7 @@
    "File:Kuznetsk Alatau 1.jpg": "2026-12-02",
    "File:Kyzylkum Desert in Uzbekistan.jpg": "2026-11-26",
    "File:Las Guevaras Sunset, Margarita Island.jpg": "2026-12-06",
+   "File:Last sunlight on Rochetaillée, from Villard-Reculas, 2026.jpg": "2026-12-09",
    "File:Lever du 16 Juillet 2025.jpg": "2026-11-27",
    "File:Main Range Track, Kosciuszko National Park 12.jpg": "2026-12-06",
    "File:Marmolada, Italy.jpg": "2026-12-05",
@@ -94,6 +97,7 @@
    "File:Rainier20200906.jpg": "2026-12-07",
    "File:San Juan Valley.jpg": "2026-12-08",
    "File:Scuol-Motta Naluns, 15-09-2023. (actm.) 01.jpg": "2026-12-04",
+   "File:Scuol-Motta Naluns, 15-09-2023. (actm.) 09.jpg": "2026-12-09",
    "File:Scuol-Motta Naluns, 15-09-2023. (actm.) 14.jpg": "2026-12-02",
    "File:Skull Rock and the Milky Way shot 1 (35703879576).jpg": "2026-11-29",
    "File:Skull Rock and the Milky Way shot 2 (34902821654).jpg": "2026-11-30",
@@ -117,6 +121,7 @@
    "3083": "2026-12-05",
    "4302": "2026-12-02",
    "4308": "2026-12-08",
+   "4313": "2026-12-09",
    "4961": "2026-12-01",
    "5344": "2026-11-24",
    "5348": "2026-12-06",
@@ -141,52 +146,52 @@
    {
     "dosya": "Ayet/00-gunun-ayeti.jpg",
     "fotograf": {
-     "baslik": "File:San Juan Valley.jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/San_Juan_Valley.jpg/3840px-San_Juan_Valley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "baslik": "File:Last sunlight on Rochetaillée, from Villard-Reculas, 2026.jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Last_sunlight_on_Rochetaill%C3%A9e%2C_from_Villard-Reculas%2C_2026.jpg/1280px-Last_sunlight_on_Rochetaill%C3%A9e%2C_from_Villard-Reculas%2C_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "lisans": "cc0",
      "lisans_adi": "CC0",
-     "ozgun_sha1": "ec046cc64d09ea73472dec6514b0f6f4e3b0ef38",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:San_Juan_Valley.jpg",
-     "yazar": "Wilfredo Rodríguez (Wilfredor)"
+     "ozgun_sha1": "1b5754199390924f466d56934362d8215996ff48",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Last_sunlight_on_Rochetaill%C3%A9e,_from_Villard-Reculas,_2026.jpg",
+     "yazar": "DimiTalen"
     },
-    "kayit": "94:5-6",
+    "kayit": "94:7-8",
     "kaynak": "Arapça: Tanzil.net, Uthmani 1.1 (CC BY 3.0) · Meal: Rowwad Tercüme Merkezi, Türkçe 1.0.4 · QuranEnc.com",
-    "kunye": "İnşirâh Sûresi, 94:5-6",
+    "kunye": "İnşirâh Sûresi, 94:7-8",
     "tur": "ayet"
    },
    {
     "dosya": "Hadis/00-gunun-hadisi.jpg",
     "fotograf": {
-     "baslik": "File:Waxing half moon over Brofjorden 1.jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Waxing_half_moon_over_Brofjorden_1.jpg/3840px-Waxing_half_moon_over_Brofjorden_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "baslik": "File:Scuol-Motta Naluns, 15-09-2023. (actm.) 09.jpg",
+     "indirilen": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Scuol-Motta_Naluns%2C_15-09-2023._%28actm.%29_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "lisans": "cc0",
      "lisans_adi": "CC0",
-     "ozgun_sha1": "81ba96a4e6157c4a1545ba965cc4ad9b13de9a76",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Waxing_half_moon_over_Brofjorden_1.jpg",
-     "yazar": "W.carter"
+     "ozgun_sha1": "735926645c08c6328ee1090c4b32b68e015d01f1",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Scuol-Motta_Naluns,_15-09-2023._(actm.)_09.jpg",
+     "yazar": "Agnes Monkelbaan"
     },
-    "kayit": "hadeethenc:4308",
-    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/4308",
-    "kunye": "Sahih Hadis · Müslim rivayet etmiştir",
+    "kayit": "hadeethenc:4313",
+    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/4313",
+    "kunye": "Sahih Hadis · Muttefekun Aleyh",
     "tur": "hadis"
    },
    {
     "dosya": "Dua/00-gunun-duasi.jpg",
     "fotograf": {
-     "baslik": "File:Iceberg in North Star Bay, Greenland.jpg",
-     "indirilen": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Iceberg_in_North_Star_Bay%2C_Greenland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "lisans": "pd",
-     "lisans_adi": "Public domain",
-     "ozgun_sha1": "106a22be138274384eefad317b08d84f743f7673",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Iceberg_in_North_Star_Bay,_Greenland.jpg",
-     "yazar": "Jeremy Harbeck"
+     "baslik": "File:Juan Griego Sunset.jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Juan_Griego_Sunset.jpg/3840px-Juan_Griego_Sunset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lisans": "cc0",
+     "lisans_adi": "CC0",
+     "ozgun_sha1": "31e75119e15518b56ee9658bb629a4e4d0c3e174",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Juan_Griego_Sunset.jpg",
+     "yazar": "Wilfredo Rodríguez (Wilfredor)"
     },
-    "kayit": "2:201",
+    "kayit": "59:10",
     "kaynak": "Arapça: Tanzil.net, Uthmani 1.1 (CC BY 3.0) · Meal: Rowwad Tercüme Merkezi, Türkçe 1.0.4 · QuranEnc.com",
-    "kunye": "Bakara Sûresi, 2:201",
+    "kunye": "Haşr Sûresi, 59:10",
     "tur": "dua"
    }
   ],
-  "tarih": "2026-12-08"
+  "tarih": "2026-12-09"
  }
 }
