@@ -5,6 +5,7 @@
    "103:1-3": "2026-11-18",
    "112:1-4": "2026-11-24",
    "11:115": "2026-12-05",
+   "13:28": "2026-12-10",
    "14:7": "2026-11-20",
    "16:128": "2026-12-04",
    "25:63": "2026-11-22",
@@ -38,6 +39,7 @@
    "2:127": "2026-11-28",
    "2:201": "2026-12-08",
    "3:16": "2026-11-26",
+   "3:193": "2026-12-10",
    "3:38": "2026-12-01",
    "3:53": "2026-11-21",
    "3:8": "2026-11-25",
@@ -53,9 +55,9 @@
    "File:Agios Minas bay Chalkida Greece.jpg": "2026-11-21",
    "File:Atardecer en Selva del Estado Anzoategui en Chaguaramal.jpg": "2026-12-05",
    "File:Backlit Margarita Island Sunset in Las Guevaras, Venezuela CaptureNX2.jpg": "2026-11-19",
-   "File:Bayanzag 02.jpg": "2026-11-19",
+   "File:Bayanzag 02.jpg": "2026-12-10",
    "File:Bayanzag 03.jpg": "2026-12-07",
-   "File:Bayanzag 07.jpg": "2026-11-18",
+   "File:Bayanzag 07.jpg": "2026-12-10",
    "File:Bayanzag 10.jpg": "2026-11-22",
    "File:Blankenburg, Luisenburg (Mai 2023).jpg": "2026-11-24",
    "File:Camel at Khongoryn Els 01.jpg": "2026-11-25",
@@ -113,7 +115,7 @@
    "File:View in an easterly direction towards the Western Alps at the location of Grenoble.jpg": "2026-12-03",
    "File:Wadi rum desert.jpg": "2026-11-24",
    "File:Waxing half moon over Brofjorden 1.jpg": "2026-12-08",
-   "File:Wetterspitzen (Stubaier Alpen).jpg": "2026-11-18",
+   "File:Wetterspitzen (Stubaier Alpen).jpg": "2026-12-10",
    "File:Île d'Orléans 009.jpg": "2026-11-28"
   },
   "hadis": {
@@ -137,6 +139,7 @@
    "5840": "2026-12-03",
    "5866": "2026-11-30",
    "6405": "2026-11-29",
+   "66255": "2026-12-10",
    "66272": "2026-11-23",
    "66511": "2026-11-28"
   }
@@ -146,52 +149,52 @@
    {
     "dosya": "Ayet/00-gunun-ayeti.jpg",
     "fotograf": {
-     "baslik": "File:Last sunlight on Rochetaillée, from Villard-Reculas, 2026.jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Last_sunlight_on_Rochetaill%C3%A9e%2C_from_Villard-Reculas%2C_2026.jpg/1280px-Last_sunlight_on_Rochetaill%C3%A9e%2C_from_Villard-Reculas%2C_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "baslik": "File:Wetterspitzen (Stubaier Alpen).jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Wetterspitzen_%28Stubaier_Alpen%29.jpg/3840px-Wetterspitzen_%28Stubaier_Alpen%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "lisans": "cc0",
      "lisans_adi": "CC0",
-     "ozgun_sha1": "1b5754199390924f466d56934362d8215996ff48",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Last_sunlight_on_Rochetaill%C3%A9e,_from_Villard-Reculas,_2026.jpg",
-     "yazar": "DimiTalen"
+     "ozgun_sha1": "d04ca4e2a844a70f318429c435da0c10d70c6231",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Wetterspitzen_(Stubaier_Alpen).jpg",
+     "yazar": "Jörg Braukmann"
     },
-    "kayit": "94:7-8",
+    "kayit": "13:28",
     "kaynak": "Arapça: Tanzil.net, Uthmani 1.1 (CC BY 3.0) · Meal: Rowwad Tercüme Merkezi, Türkçe 1.0.4 · QuranEnc.com",
-    "kunye": "İnşirâh Sûresi, 94:7-8",
+    "kunye": "Ra‘d Sûresi, 13:28",
     "tur": "ayet"
    },
    {
     "dosya": "Hadis/00-gunun-hadisi.jpg",
     "fotograf": {
-     "baslik": "File:Scuol-Motta Naluns, 15-09-2023. (actm.) 09.jpg",
-     "indirilen": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Scuol-Motta_Naluns%2C_15-09-2023._%28actm.%29_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "baslik": "File:Bayanzag 07.jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Bayanzag_07.jpg/3840px-Bayanzag_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "lisans": "cc0",
      "lisans_adi": "CC0",
-     "ozgun_sha1": "735926645c08c6328ee1090c4b32b68e015d01f1",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Scuol-Motta_Naluns,_15-09-2023._(actm.)_09.jpg",
-     "yazar": "Agnes Monkelbaan"
+     "ozgun_sha1": "fa150fd1e1e451fbc30ee719e0010a70382f8e09",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Bayanzag_07.jpg",
+     "yazar": "Bernard Gagnon"
     },
-    "kayit": "hadeethenc:4313",
-    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/4313",
-    "kunye": "Sahih Hadis · Muttefekun Aleyh",
+    "kayit": "hadeethenc:66255",
+    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/66255",
+    "kunye": "Sahih Hadis · Ebû Dâvûd, Tirmizî ve Ahmed rivayet etmiştir",
     "tur": "hadis"
    },
    {
     "dosya": "Dua/00-gunun-duasi.jpg",
     "fotograf": {
-     "baslik": "File:Juan Griego Sunset.jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Juan_Griego_Sunset.jpg/3840px-Juan_Griego_Sunset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "baslik": "File:Bayanzag 02.jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Bayanzag_02.jpg/3840px-Bayanzag_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "lisans": "cc0",
      "lisans_adi": "CC0",
-     "ozgun_sha1": "31e75119e15518b56ee9658bb629a4e4d0c3e174",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Juan_Griego_Sunset.jpg",
-     "yazar": "Wilfredo Rodríguez (Wilfredor)"
+     "ozgun_sha1": "615d65b7be3fc0f337eba31c823dbf8170c636a0",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Bayanzag_02.jpg",
+     "yazar": "Bernard Gagnon"
     },
-    "kayit": "59:10",
+    "kayit": "3:193",
     "kaynak": "Arapça: Tanzil.net, Uthmani 1.1 (CC BY 3.0) · Meal: Rowwad Tercüme Merkezi, Türkçe 1.0.4 · QuranEnc.com",
-    "kunye": "Haşr Sûresi, 59:10",
+    "kunye": "Âl-i İmrân Sûresi, 3:193",
     "tur": "dua"
    }
   ],
-  "tarih": "2026-12-09"
+  "tarih": "2026-12-10"
  }
 }
