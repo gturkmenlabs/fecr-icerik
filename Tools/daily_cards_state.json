@@ -12,6 +12,7 @@
    "2:153": "2026-12-06",
    "35:15": "2026-11-26",
    "39:10": "2026-11-23",
+   "3:92": "2026-12-11",
    "40:60": "2026-11-30",
    "49:10": "2026-11-27",
    "50:16": "2026-11-25",
@@ -35,6 +36,7 @@
    "23:109": "2026-12-03",
    "23:29": "2026-11-27",
    "26:83-85": "2026-12-04",
+   "27:19": "2026-12-11",
    "28:24": "2026-11-22",
    "2:127": "2026-11-28",
    "2:201": "2026-12-08",
@@ -54,7 +56,7 @@
   "fotograf": {
    "File:Agios Minas bay Chalkida Greece.jpg": "2026-11-21",
    "File:Atardecer en Selva del Estado Anzoategui en Chaguaramal.jpg": "2026-12-05",
-   "File:Backlit Margarita Island Sunset in Las Guevaras, Venezuela CaptureNX2.jpg": "2026-11-19",
+   "File:Backlit Margarita Island Sunset in Las Guevaras, Venezuela CaptureNX2.jpg": "2026-12-11",
    "File:Bayanzag 02.jpg": "2026-12-10",
    "File:Bayanzag 03.jpg": "2026-12-07",
    "File:Bayanzag 07.jpg": "2026-12-10",
@@ -63,7 +65,7 @@
    "File:Camel at Khongoryn Els 01.jpg": "2026-11-25",
    "File:Camels in Gobi Desert 01.jpg": "2026-12-01",
    "File:Center of the Milky Way Galaxy IV – Composite.jpg": "2026-12-07",
-   "File:Desenka meadow 2016 G3.jpg": "2026-11-20",
+   "File:Desenka meadow 2016 G3.jpg": "2026-12-11",
    "File:Desenka meadow 2019 G2.jpg": "2026-11-22",
    "File:Desna river Vinn meadow 2019 G01.jpg": "2026-11-27",
    "File:El Guamache Bay sunset.jpg": "2026-11-29",
@@ -86,7 +88,7 @@
    "File:Lever du 16 Juillet 2025.jpg": "2026-11-27",
    "File:Main Range Track, Kosciuszko National Park 12.jpg": "2026-12-06",
    "File:Marmolada, Italy.jpg": "2026-12-05",
-   "File:Milky Way Galaxy of Joshua Tree (18202055872).jpg": "2026-11-19",
+   "File:Milky Way Galaxy of Joshua Tree (18202055872).jpg": "2026-12-11",
    "File:Milky Way IR Spitzer.jpg": "2026-11-21",
    "File:Milky Way over dunes in Great Sand Dunes National Park, Colorado, United States.jpg": "2026-12-02",
    "File:Moraine Lake 17092005.jpg": "2026-11-23",
@@ -124,6 +126,7 @@
    "4302": "2026-12-02",
    "4308": "2026-12-08",
    "4313": "2026-12-09",
+   "4704": "2026-12-11",
    "4961": "2026-12-01",
    "5344": "2026-11-24",
    "5348": "2026-12-06",
@@ -149,52 +152,52 @@
    {
     "dosya": "Ayet/00-gunun-ayeti.jpg",
     "fotograf": {
-     "baslik": "File:Wetterspitzen (Stubaier Alpen).jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Wetterspitzen_%28Stubaier_Alpen%29.jpg/3840px-Wetterspitzen_%28Stubaier_Alpen%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "lisans": "cc0",
-     "lisans_adi": "CC0",
-     "ozgun_sha1": "d04ca4e2a844a70f318429c435da0c10d70c6231",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Wetterspitzen_(Stubaier_Alpen).jpg",
-     "yazar": "Jörg Braukmann"
+     "baslik": "File:Milky Way Galaxy of Joshua Tree (18202055872).jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Milky_Way_Galaxy_of_Joshua_Tree_%2818202055872%29.jpg/3840px-Milky_Way_Galaxy_of_Joshua_Tree_%2818202055872%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lisans": "pd",
+     "lisans_adi": "Public domain",
+     "ozgun_sha1": "233764fd2c12227bd58aca853d747f1b6ff38215",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Milky_Way_Galaxy_of_Joshua_Tree_(18202055872).jpg",
+     "yazar": "Joshua Tree National Park"
     },
-    "kayit": "13:28",
+    "kayit": "3:92",
     "kaynak": "Arapça: Tanzil.net, Uthmani 1.1 (CC BY 3.0) · Meal: Rowwad Tercüme Merkezi, Türkçe 1.0.4 · QuranEnc.com",
-    "kunye": "Ra‘d Sûresi, 13:28",
+    "kunye": "Âl-i İmrân Sûresi, 3:92",
     "tur": "ayet"
    },
    {
     "dosya": "Hadis/00-gunun-hadisi.jpg",
     "fotograf": {
-     "baslik": "File:Bayanzag 07.jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Bayanzag_07.jpg/3840px-Bayanzag_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "baslik": "File:Backlit Margarita Island Sunset in Las Guevaras, Venezuela CaptureNX2.jpg",
+     "indirilen": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Backlit_Margarita_Island_Sunset_in_Las_Guevaras%2C_Venezuela_CaptureNX2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "lisans": "cc0",
      "lisans_adi": "CC0",
-     "ozgun_sha1": "fa150fd1e1e451fbc30ee719e0010a70382f8e09",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Bayanzag_07.jpg",
-     "yazar": "Bernard Gagnon"
+     "ozgun_sha1": "b7ccc23cd71a1481976a543ccec9a3e2008c2eb5",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Backlit_Margarita_Island_Sunset_in_Las_Guevaras,_Venezuela_CaptureNX2.jpg",
+     "yazar": "Wilfredo Rodríguez (Wilfredor)"
     },
-    "kayit": "hadeethenc:66255",
-    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/66255",
-    "kunye": "Sahih Hadis · Ebû Dâvûd, Tirmizî ve Ahmed rivayet etmiştir",
+    "kayit": "hadeethenc:4704",
+    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/4704",
+    "kunye": "Sahih Hadis · Buhârî rivayet etmiştir",
     "tur": "hadis"
    },
    {
     "dosya": "Dua/00-gunun-duasi.jpg",
     "fotograf": {
-     "baslik": "File:Bayanzag 02.jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Bayanzag_02.jpg/3840px-Bayanzag_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "lisans": "cc0",
-     "lisans_adi": "CC0",
-     "ozgun_sha1": "615d65b7be3fc0f337eba31c823dbf8170c636a0",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Bayanzag_02.jpg",
-     "yazar": "Bernard Gagnon"
+     "baslik": "File:Desenka meadow 2016 G3.jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Desenka_meadow_2016_G3.jpg/3840px-Desenka_meadow_2016_G3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lisans": "pd",
+     "lisans_adi": "Public domain",
+     "ozgun_sha1": "6f6a613ba83b7dd55ccefd4059ddd718606ea90c",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Desenka_meadow_2016_G3.jpg",
+     "yazar": "George Chernilevsky"
     },
-    "kayit": "3:193",
+    "kayit": "27:19",
     "kaynak": "Arapça: Tanzil.net, Uthmani 1.1 (CC BY 3.0) · Meal: Rowwad Tercüme Merkezi, Türkçe 1.0.4 · QuranEnc.com",
-    "kunye": "Âl-i İmrân Sûresi, 3:193",
+    "kunye": "Neml Sûresi, 27:19",
     "tur": "dua"
    }
   ],
-  "tarih": "2026-12-10"
+  "tarih": "2026-12-11"
  }
 }
