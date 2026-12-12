@@ -9,6 +9,7 @@
    "14:7": "2026-11-20",
    "16:128": "2026-12-04",
    "25:63": "2026-11-22",
+   "29:45": "2026-12-12",
    "2:153": "2026-12-06",
    "35:15": "2026-11-26",
    "39:10": "2026-11-23",
@@ -31,6 +32,7 @@
    "14:40": "2026-11-19",
    "17:24": "2026-12-02",
    "17:80": "2026-12-07",
+   "18:10": "2026-12-12",
    "20:114": "2026-12-05",
    "21:89": "2026-12-06",
    "23:109": "2026-12-03",
@@ -54,7 +56,7 @@
    "h:5491": "2026-11-29"
   },
   "fotograf": {
-   "File:Agios Minas bay Chalkida Greece.jpg": "2026-11-21",
+   "File:Agios Minas bay Chalkida Greece.jpg": "2026-12-12",
    "File:Atardecer en Selva del Estado Anzoategui en Chaguaramal.jpg": "2026-12-05",
    "File:Backlit Margarita Island Sunset in Las Guevaras, Venezuela CaptureNX2.jpg": "2026-12-11",
    "File:Bayanzag 02.jpg": "2026-12-10",
@@ -72,7 +74,7 @@
    "File:El Guamache Bay, Margarita island.jpg": "2026-11-22",
    "File:Firestorm of Star Birth in Galaxy Centaurus A.jpg": "2026-11-30",
    "File:Flying bird.jpg": "2026-12-04",
-   "File:Glattblatt-Aster (September 2025).jpg": "2026-11-20",
+   "File:Glattblatt-Aster (September 2025).jpg": "2026-12-12",
    "File:Honigbiene (Oktober 2023).jpg": "2026-11-26",
    "File:ISS046-E-3699.JPG": "2026-11-29",
    "File:Iceberg in North Star Bay, Greenland.jpg": "2026-12-08",
@@ -97,7 +99,7 @@
    "File:NASA’s Webb Reveals Cosmic Cliffs, Glittering Landscape of Star Birth.jpg": "2026-11-23",
    "File:Nuages à Saint-Maurice-de-Beynost le 2019-07-08.jpg": "2026-12-04",
    "File:Parc du réservoir Beaudet.jpg": "2026-11-28",
-   "File:Quill-shaped cirrus cloud.jpg": "2026-11-20",
+   "File:Quill-shaped cirrus cloud.jpg": "2026-12-12",
    "File:Rainier20200906.jpg": "2026-12-07",
    "File:San Juan Valley.jpg": "2026-12-08",
    "File:Scuol-Motta Naluns, 15-09-2023. (actm.) 01.jpg": "2026-12-04",
@@ -141,6 +143,7 @@
    "5803": "2026-11-20",
    "5840": "2026-12-03",
    "5866": "2026-11-30",
+   "6267": "2026-12-12",
    "6405": "2026-11-29",
    "66255": "2026-12-10",
    "66272": "2026-11-23",
@@ -152,52 +155,52 @@
    {
     "dosya": "Ayet/00-gunun-ayeti.jpg",
     "fotograf": {
-     "baslik": "File:Milky Way Galaxy of Joshua Tree (18202055872).jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Milky_Way_Galaxy_of_Joshua_Tree_%2818202055872%29.jpg/3840px-Milky_Way_Galaxy_of_Joshua_Tree_%2818202055872%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "lisans": "pd",
-     "lisans_adi": "Public domain",
-     "ozgun_sha1": "233764fd2c12227bd58aca853d747f1b6ff38215",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Milky_Way_Galaxy_of_Joshua_Tree_(18202055872).jpg",
-     "yazar": "Joshua Tree National Park"
+     "baslik": "File:Glattblatt-Aster (September 2025).jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Glattblatt-Aster_%28September_2025%29.jpg/3840px-Glattblatt-Aster_%28September_2025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lisans": "cc0",
+     "lisans_adi": "CC0",
+     "ozgun_sha1": "43838a2868ea64c9d9f7327e82167d2cdb133334",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Glattblatt-Aster_(September_2025).jpg",
+     "yazar": "Romzig"
     },
-    "kayit": "3:92",
+    "kayit": "29:45",
     "kaynak": "Arapça: Tanzil.net, Uthmani 1.1 (CC BY 3.0) · Meal: Rowwad Tercüme Merkezi, Türkçe 1.0.4 · QuranEnc.com",
-    "kunye": "Âl-i İmrân Sûresi, 3:92",
+    "kunye": "Ankebût Sûresi, 29:45",
     "tur": "ayet"
    },
    {
     "dosya": "Hadis/00-gunun-hadisi.jpg",
     "fotograf": {
-     "baslik": "File:Backlit Margarita Island Sunset in Las Guevaras, Venezuela CaptureNX2.jpg",
-     "indirilen": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Backlit_Margarita_Island_Sunset_in_Las_Guevaras%2C_Venezuela_CaptureNX2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "baslik": "File:Quill-shaped cirrus cloud.jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Quill-shaped_cirrus_cloud.jpg/3840px-Quill-shaped_cirrus_cloud.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "lisans": "cc0",
      "lisans_adi": "CC0",
-     "ozgun_sha1": "b7ccc23cd71a1481976a543ccec9a3e2008c2eb5",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Backlit_Margarita_Island_Sunset_in_Las_Guevaras,_Venezuela_CaptureNX2.jpg",
-     "yazar": "Wilfredo Rodríguez (Wilfredor)"
+     "ozgun_sha1": "05cd797b9e461f2e6ff76fa7bb7581ae7b3c19b8",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Quill-shaped_cirrus_cloud.jpg",
+     "yazar": "W.carter"
     },
-    "kayit": "hadeethenc:4704",
-    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/4704",
-    "kunye": "Sahih Hadis · Buhârî rivayet etmiştir",
+    "kayit": "hadeethenc:6267",
+    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/6267",
+    "kunye": "Hasen Hadis · İbn Mâce rivayet etmiştir - Tirmizî rivayet etmiştir - Ebû Dâvûd rivayet etmiştir - Ahmed rivayet etmiştir - Dârimî rivayet etmiştir",
     "tur": "hadis"
    },
    {
     "dosya": "Dua/00-gunun-duasi.jpg",
     "fotograf": {
-     "baslik": "File:Desenka meadow 2016 G3.jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Desenka_meadow_2016_G3.jpg/3840px-Desenka_meadow_2016_G3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "lisans": "pd",
-     "lisans_adi": "Public domain",
-     "ozgun_sha1": "6f6a613ba83b7dd55ccefd4059ddd718606ea90c",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Desenka_meadow_2016_G3.jpg",
-     "yazar": "George Chernilevsky"
+     "baslik": "File:Agios Minas bay Chalkida Greece.jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Agios_Minas_bay_Chalkida_Greece.jpg/3840px-Agios_Minas_bay_Chalkida_Greece.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lisans": "cc0",
+     "lisans_adi": "CC0",
+     "ozgun_sha1": "aaa0784be896a70c11c0ce53cc0ea17a431891b8",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Agios_Minas_bay_Chalkida_Greece.jpg",
+     "yazar": "Jebulon"
     },
-    "kayit": "27:19",
+    "kayit": "18:10",
     "kaynak": "Arapça: Tanzil.net, Uthmani 1.1 (CC BY 3.0) · Meal: Rowwad Tercüme Merkezi, Türkçe 1.0.4 · QuranEnc.com",
-    "kunye": "Neml Sûresi, 27:19",
+    "kunye": "Kehf Sûresi, 18:10",
     "tur": "dua"
    }
   ],
-  "tarih": "2026-12-11"
+  "tarih": "2026-12-12"
  }
 }
