@@ -11,6 +11,7 @@
    "25:63": "2026-11-22",
    "29:45": "2026-12-12",
    "2:153": "2026-12-06",
+   "30:21": "2026-12-13",
    "35:15": "2026-11-26",
    "39:10": "2026-11-23",
    "3:92": "2026-12-11",
@@ -29,6 +30,7 @@
    "99:7-8": "2026-11-29"
   },
   "dua": {
+   "12:101": "2026-12-13",
    "14:40": "2026-11-19",
    "17:24": "2026-12-02",
    "17:80": "2026-12-07",
@@ -68,7 +70,7 @@
    "File:Camels in Gobi Desert 01.jpg": "2026-12-01",
    "File:Center of the Milky Way Galaxy IV – Composite.jpg": "2026-12-07",
    "File:Desenka meadow 2016 G3.jpg": "2026-12-11",
-   "File:Desenka meadow 2019 G2.jpg": "2026-11-22",
+   "File:Desenka meadow 2019 G2.jpg": "2026-12-13",
    "File:Desna river Vinn meadow 2019 G01.jpg": "2026-11-27",
    "File:El Guamache Bay sunset.jpg": "2026-11-29",
    "File:El Guamache Bay, Margarita island.jpg": "2026-11-22",
@@ -80,7 +82,7 @@
    "File:Iceberg in North Star Bay, Greenland.jpg": "2026-12-08",
    "File:Juan Griego Sunset.jpg": "2026-12-09",
    "File:Khongoryn Els 08.jpg": "2026-11-24",
-   "File:Khongoryn Els 10.jpg": "2026-11-21",
+   "File:Khongoryn Els 10.jpg": "2026-12-13",
    "File:Komargorod pond 2013 G3.jpg": "2026-12-05",
    "File:Komargorod pond 2013 G5.jpg": "2026-12-03",
    "File:Kuznetsk Alatau 1.jpg": "2026-12-02",
@@ -91,7 +93,7 @@
    "File:Main Range Track, Kosciuszko National Park 12.jpg": "2026-12-06",
    "File:Marmolada, Italy.jpg": "2026-12-05",
    "File:Milky Way Galaxy of Joshua Tree (18202055872).jpg": "2026-12-11",
-   "File:Milky Way IR Spitzer.jpg": "2026-11-21",
+   "File:Milky Way IR Spitzer.jpg": "2026-12-13",
    "File:Milky Way over dunes in Great Sand Dunes National Park, Colorado, United States.jpg": "2026-12-02",
    "File:Moraine Lake 17092005.jpg": "2026-11-23",
    "File:Mt Redoubt 2009-03-21 1237756418 ak231.JPG": "2026-12-01",
@@ -125,6 +127,7 @@
   "hadis": {
    "3074": "2026-11-18",
    "3083": "2026-12-05",
+   "3911": "2026-12-13",
    "4302": "2026-12-02",
    "4308": "2026-12-08",
    "4313": "2026-12-09",
@@ -155,52 +158,52 @@
    {
     "dosya": "Ayet/00-gunun-ayeti.jpg",
     "fotograf": {
-     "baslik": "File:Glattblatt-Aster (September 2025).jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Glattblatt-Aster_%28September_2025%29.jpg/3840px-Glattblatt-Aster_%28September_2025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "baslik": "File:Khongoryn Els 10.jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Khongoryn_Els_10.jpg/3840px-Khongoryn_Els_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "lisans": "cc0",
      "lisans_adi": "CC0",
-     "ozgun_sha1": "43838a2868ea64c9d9f7327e82167d2cdb133334",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Glattblatt-Aster_(September_2025).jpg",
-     "yazar": "Romzig"
+     "ozgun_sha1": "af03a43d20db05dd5755dfeb44e0d1bf53c0458c",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Khongoryn_Els_10.jpg",
+     "yazar": "Bernard Gagnon"
     },
-    "kayit": "29:45",
+    "kayit": "30:21",
     "kaynak": "Arapça: Tanzil.net, Uthmani 1.1 (CC BY 3.0) · Meal: Rowwad Tercüme Merkezi, Türkçe 1.0.4 · QuranEnc.com",
-    "kunye": "Ankebût Sûresi, 29:45",
+    "kunye": "Rûm Sûresi, 30:21",
     "tur": "ayet"
    },
    {
     "dosya": "Hadis/00-gunun-hadisi.jpg",
     "fotograf": {
-     "baslik": "File:Quill-shaped cirrus cloud.jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Quill-shaped_cirrus_cloud.jpg/3840px-Quill-shaped_cirrus_cloud.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "lisans": "cc0",
-     "lisans_adi": "CC0",
-     "ozgun_sha1": "05cd797b9e461f2e6ff76fa7bb7581ae7b3c19b8",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Quill-shaped_cirrus_cloud.jpg",
-     "yazar": "W.carter"
+     "baslik": "File:Milky Way IR Spitzer.jpg",
+     "indirilen": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Milky_Way_IR_Spitzer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "lisans": "pd",
+     "lisans_adi": "Public domain",
+     "ozgun_sha1": "f29b419a320c7313d7e65854fdece40697b391d7",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Milky_Way_IR_Spitzer.jpg",
+     "yazar": "Credit: NASA/JPL-Caltech/S. Stolovy (Spitzer Science Center/Caltech)"
     },
-    "kayit": "hadeethenc:6267",
-    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/6267",
-    "kunye": "Hasen Hadis · İbn Mâce rivayet etmiştir - Tirmizî rivayet etmiştir - Ebû Dâvûd rivayet etmiştir - Ahmed rivayet etmiştir - Dârimî rivayet etmiştir",
+    "kayit": "hadeethenc:3911",
+    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/3911",
+    "kunye": "Sahih Hadis · Müslim rivayet etmiştir - Muttefekun Aleyh",
     "tur": "hadis"
    },
    {
     "dosya": "Dua/00-gunun-duasi.jpg",
     "fotograf": {
-     "baslik": "File:Agios Minas bay Chalkida Greece.jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Agios_Minas_bay_Chalkida_Greece.jpg/3840px-Agios_Minas_bay_Chalkida_Greece.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "lisans": "cc0",
-     "lisans_adi": "CC0",
-     "ozgun_sha1": "aaa0784be896a70c11c0ce53cc0ea17a431891b8",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Agios_Minas_bay_Chalkida_Greece.jpg",
-     "yazar": "Jebulon"
+     "baslik": "File:Desenka meadow 2019 G2.jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Desenka_meadow_2019_G2.jpg/3840px-Desenka_meadow_2019_G2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lisans": "pd",
+     "lisans_adi": "Public domain",
+     "ozgun_sha1": "87459a1e6bfc0edcacaa557a01a3b39e743827ca",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Desenka_meadow_2019_G2.jpg",
+     "yazar": "George Chernilevsky"
     },
-    "kayit": "18:10",
+    "kayit": "12:101",
     "kaynak": "Arapça: Tanzil.net, Uthmani 1.1 (CC BY 3.0) · Meal: Rowwad Tercüme Merkezi, Türkçe 1.0.4 · QuranEnc.com",
-    "kunye": "Kehf Sûresi, 18:10",
+    "kunye": "Yûsuf Sûresi, 12:101",
     "tur": "dua"
    }
   ],
-  "tarih": "2026-12-12"
+  "tarih": "2026-12-13"
  }
 }
