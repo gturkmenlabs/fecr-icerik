@@ -12,6 +12,7 @@
    "29:45": "2026-12-12",
    "2:153": "2026-12-06",
    "30:21": "2026-12-13",
+   "33:41-42": "2026-12-14",
    "35:15": "2026-11-26",
    "39:10": "2026-11-23",
    "3:92": "2026-12-11",
@@ -38,6 +39,7 @@
    "20:114": "2026-12-05",
    "21:89": "2026-12-06",
    "23:109": "2026-12-03",
+   "23:118": "2026-12-14",
    "23:29": "2026-11-27",
    "26:83-85": "2026-12-04",
    "27:19": "2026-12-11",
@@ -64,7 +66,7 @@
    "File:Bayanzag 02.jpg": "2026-12-10",
    "File:Bayanzag 03.jpg": "2026-12-07",
    "File:Bayanzag 07.jpg": "2026-12-10",
-   "File:Bayanzag 10.jpg": "2026-11-22",
+   "File:Bayanzag 10.jpg": "2026-12-14",
    "File:Blankenburg, Luisenburg (Mai 2023).jpg": "2026-11-24",
    "File:Camel at Khongoryn Els 01.jpg": "2026-11-25",
    "File:Camels in Gobi Desert 01.jpg": "2026-12-01",
@@ -73,7 +75,7 @@
    "File:Desenka meadow 2019 G2.jpg": "2026-12-13",
    "File:Desna river Vinn meadow 2019 G01.jpg": "2026-11-27",
    "File:El Guamache Bay sunset.jpg": "2026-11-29",
-   "File:El Guamache Bay, Margarita island.jpg": "2026-11-22",
+   "File:El Guamache Bay, Margarita island.jpg": "2026-12-14",
    "File:Firestorm of Star Birth in Galaxy Centaurus A.jpg": "2026-11-30",
    "File:Flying bird.jpg": "2026-12-04",
    "File:Glattblatt-Aster (September 2025).jpg": "2026-12-12",
@@ -98,7 +100,7 @@
    "File:Moraine Lake 17092005.jpg": "2026-11-23",
    "File:Mt Redoubt 2009-03-21 1237756418 ak231.JPG": "2026-12-01",
    "File:Muemliswil Wechten 01.jpg": "2026-11-23",
-   "File:NASA’s Webb Reveals Cosmic Cliffs, Glittering Landscape of Star Birth.jpg": "2026-11-23",
+   "File:NASA’s Webb Reveals Cosmic Cliffs, Glittering Landscape of Star Birth.jpg": "2026-12-14",
    "File:Nuages à Saint-Maurice-de-Beynost le 2019-07-08.jpg": "2026-12-04",
    "File:Parc du réservoir Beaudet.jpg": "2026-11-28",
    "File:Quill-shaped cirrus cloud.jpg": "2026-12-12",
@@ -141,6 +143,7 @@
    "5449": "2026-11-26",
    "5510": "2026-11-27",
    "5512": "2026-11-25",
+   "5522": "2026-12-14",
    "5796": "2026-11-21",
    "5799": "2026-11-22",
    "5803": "2026-11-20",
@@ -158,52 +161,52 @@
    {
     "dosya": "Ayet/00-gunun-ayeti.jpg",
     "fotograf": {
-     "baslik": "File:Khongoryn Els 10.jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Khongoryn_Els_10.jpg/3840px-Khongoryn_Els_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "baslik": "File:El Guamache Bay, Margarita island.jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/El_Guamache_Bay%2C_Margarita_island.jpg/3840px-El_Guamache_Bay%2C_Margarita_island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "lisans": "cc0",
      "lisans_adi": "CC0",
-     "ozgun_sha1": "af03a43d20db05dd5755dfeb44e0d1bf53c0458c",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Khongoryn_Els_10.jpg",
-     "yazar": "Bernard Gagnon"
+     "ozgun_sha1": "73eb4ff3fd9d171dc70e74845da3dbf1538ed9b1",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:El_Guamache_Bay,_Margarita_island.jpg",
+     "yazar": "Wilfredo Rodríguez (Wilfredor)"
     },
-    "kayit": "30:21",
+    "kayit": "33:41-42",
     "kaynak": "Arapça: Tanzil.net, Uthmani 1.1 (CC BY 3.0) · Meal: Rowwad Tercüme Merkezi, Türkçe 1.0.4 · QuranEnc.com",
-    "kunye": "Rûm Sûresi, 30:21",
+    "kunye": "Ahzâb Sûresi, 33:41-42",
     "tur": "ayet"
    },
    {
     "dosya": "Hadis/00-gunun-hadisi.jpg",
     "fotograf": {
-     "baslik": "File:Milky Way IR Spitzer.jpg",
-     "indirilen": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Milky_Way_IR_Spitzer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "lisans": "pd",
-     "lisans_adi": "Public domain",
-     "ozgun_sha1": "f29b419a320c7313d7e65854fdece40697b391d7",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Milky_Way_IR_Spitzer.jpg",
-     "yazar": "Credit: NASA/JPL-Caltech/S. Stolovy (Spitzer Science Center/Caltech)"
+     "baslik": "File:Bayanzag 10.jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Bayanzag_10.jpg/3840px-Bayanzag_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lisans": "cc0",
+     "lisans_adi": "CC0",
+     "ozgun_sha1": "11177cc7ce121f8c80e764691953167b6b8e12bc",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Bayanzag_10.jpg",
+     "yazar": "Bernard Gagnon"
     },
-    "kayit": "hadeethenc:3911",
-    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/3911",
-    "kunye": "Sahih Hadis · Müslim rivayet etmiştir - Muttefekun Aleyh",
+    "kayit": "hadeethenc:5522",
+    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/5522",
+    "kunye": "Sahih li-gayrihî · İbn Mâce rivayet etmiştir - Buhârî cezm sıygasıyla muallak olarak rivayet etmiştir - Ahmed rivayet etmiştir",
     "tur": "hadis"
    },
    {
     "dosya": "Dua/00-gunun-duasi.jpg",
     "fotograf": {
-     "baslik": "File:Desenka meadow 2019 G2.jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Desenka_meadow_2019_G2.jpg/3840px-Desenka_meadow_2019_G2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "baslik": "File:NASA’s Webb Reveals Cosmic Cliffs, Glittering Landscape of Star Birth.jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/NASA%E2%80%99s_Webb_Reveals_Cosmic_Cliffs%2C_Glittering_Landscape_of_Star_Birth.jpg/3840px-NASA%E2%80%99s_Webb_Reveals_Cosmic_Cliffs%2C_Glittering_Landscape_of_Star_Birth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "lisans": "pd",
      "lisans_adi": "Public domain",
-     "ozgun_sha1": "87459a1e6bfc0edcacaa557a01a3b39e743827ca",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Desenka_meadow_2019_G2.jpg",
-     "yazar": "George Chernilevsky"
+     "ozgun_sha1": "c7b5a67f924d1f78df3255bc5e525e5bd19d71ee",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_Webb_Reveals_Cosmic_Cliffs,_Glittering_Landscape_of_Star_Birth.jpg",
+     "yazar": "Image: National Aeronautics and Space Administration (a U.S. federal government agency; https://www.nasa.gov/ ) European space agency ( https://www.esa.int/ ), Canadian Space Agency ( https://www.asc-csa.gc.ca/eng/ ) Space Telescope Science Institute ( https://www.stsci.edu/ , science operations center for the Hubble Space Telescope )"
     },
-    "kayit": "12:101",
+    "kayit": "23:118",
     "kaynak": "Arapça: Tanzil.net, Uthmani 1.1 (CC BY 3.0) · Meal: Rowwad Tercüme Merkezi, Türkçe 1.0.4 · QuranEnc.com",
-    "kunye": "Yûsuf Sûresi, 12:101",
+    "kunye": "Mü’minûn Sûresi, 23:118",
     "tur": "dua"
    }
   ],
-  "tarih": "2026-12-13"
+  "tarih": "2026-12-14"
  }
 }
