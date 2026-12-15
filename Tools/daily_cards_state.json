@@ -15,6 +15,7 @@
    "33:41-42": "2026-12-14",
    "35:15": "2026-11-26",
    "39:10": "2026-11-23",
+   "3:134": "2026-12-15",
    "3:92": "2026-12-11",
    "40:60": "2026-11-30",
    "49:10": "2026-11-27",
@@ -33,6 +34,7 @@
   "dua": {
    "12:101": "2026-12-13",
    "14:40": "2026-11-19",
+   "14:41": "2026-12-15",
    "17:24": "2026-12-02",
    "17:80": "2026-12-07",
    "18:10": "2026-12-12",
@@ -83,7 +85,7 @@
    "File:ISS046-E-3699.JPG": "2026-11-29",
    "File:Iceberg in North Star Bay, Greenland.jpg": "2026-12-08",
    "File:Juan Griego Sunset.jpg": "2026-12-09",
-   "File:Khongoryn Els 08.jpg": "2026-11-24",
+   "File:Khongoryn Els 08.jpg": "2026-12-15",
    "File:Khongoryn Els 10.jpg": "2026-12-13",
    "File:Komargorod pond 2013 G3.jpg": "2026-12-05",
    "File:Komargorod pond 2013 G5.jpg": "2026-12-03",
@@ -97,9 +99,9 @@
    "File:Milky Way Galaxy of Joshua Tree (18202055872).jpg": "2026-12-11",
    "File:Milky Way IR Spitzer.jpg": "2026-12-13",
    "File:Milky Way over dunes in Great Sand Dunes National Park, Colorado, United States.jpg": "2026-12-02",
-   "File:Moraine Lake 17092005.jpg": "2026-11-23",
+   "File:Moraine Lake 17092005.jpg": "2026-12-15",
    "File:Mt Redoubt 2009-03-21 1237756418 ak231.JPG": "2026-12-01",
-   "File:Muemliswil Wechten 01.jpg": "2026-11-23",
+   "File:Muemliswil Wechten 01.jpg": "2026-12-15",
    "File:NASA’s Webb Reveals Cosmic Cliffs, Glittering Landscape of Star Birth.jpg": "2026-12-14",
    "File:Nuages à Saint-Maurice-de-Beynost le 2019-07-08.jpg": "2026-12-04",
    "File:Parc du réservoir Beaudet.jpg": "2026-11-28",
@@ -134,6 +136,7 @@
    "4308": "2026-12-08",
    "4313": "2026-12-09",
    "4704": "2026-12-11",
+   "4709": "2026-12-15",
    "4961": "2026-12-01",
    "5344": "2026-11-24",
    "5348": "2026-12-06",
@@ -161,52 +164,52 @@
    {
     "dosya": "Ayet/00-gunun-ayeti.jpg",
     "fotograf": {
-     "baslik": "File:El Guamache Bay, Margarita island.jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/El_Guamache_Bay%2C_Margarita_island.jpg/3840px-El_Guamache_Bay%2C_Margarita_island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "baslik": "File:Muemliswil Wechten 01.jpg",
+     "indirilen": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Muemliswil_Wechten_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "lisans": "cc0",
      "lisans_adi": "CC0",
-     "ozgun_sha1": "73eb4ff3fd9d171dc70e74845da3dbf1538ed9b1",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:El_Guamache_Bay,_Margarita_island.jpg",
-     "yazar": "Wilfredo Rodríguez (Wilfredor)"
+     "ozgun_sha1": "872a2e308097f1163c0641335a2823ea4ff6f459",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Muemliswil_Wechten_01.jpg",
+     "yazar": "Gestumblindi"
     },
-    "kayit": "33:41-42",
+    "kayit": "3:134",
     "kaynak": "Arapça: Tanzil.net, Uthmani 1.1 (CC BY 3.0) · Meal: Rowwad Tercüme Merkezi, Türkçe 1.0.4 · QuranEnc.com",
-    "kunye": "Ahzâb Sûresi, 33:41-42",
+    "kunye": "Âl-i İmrân Sûresi, 3:134",
     "tur": "ayet"
    },
    {
     "dosya": "Hadis/00-gunun-hadisi.jpg",
     "fotograf": {
-     "baslik": "File:Bayanzag 10.jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Bayanzag_10.jpg/3840px-Bayanzag_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "lisans": "cc0",
-     "lisans_adi": "CC0",
-     "ozgun_sha1": "11177cc7ce121f8c80e764691953167b6b8e12bc",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Bayanzag_10.jpg",
-     "yazar": "Bernard Gagnon"
+     "baslik": "File:Moraine Lake 17092005.jpg",
+     "indirilen": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Moraine_Lake_17092005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "lisans": "pd",
+     "lisans_adi": "Public domain",
+     "ozgun_sha1": "49ae7406505d7a28b8fe0b4bef9414c104064874",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Moraine_Lake_17092005.jpg",
+     "yazar": "Gorgo"
     },
-    "kayit": "hadeethenc:5522",
-    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/5522",
-    "kunye": "Sahih li-gayrihî · İbn Mâce rivayet etmiştir - Buhârî cezm sıygasıyla muallak olarak rivayet etmiştir - Ahmed rivayet etmiştir",
+    "kayit": "hadeethenc:4709",
+    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/4709",
+    "kunye": "Sahih Hadis · Buhârî rivayet etmiştir",
     "tur": "hadis"
    },
    {
     "dosya": "Dua/00-gunun-duasi.jpg",
     "fotograf": {
-     "baslik": "File:NASA’s Webb Reveals Cosmic Cliffs, Glittering Landscape of Star Birth.jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/NASA%E2%80%99s_Webb_Reveals_Cosmic_Cliffs%2C_Glittering_Landscape_of_Star_Birth.jpg/3840px-NASA%E2%80%99s_Webb_Reveals_Cosmic_Cliffs%2C_Glittering_Landscape_of_Star_Birth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "lisans": "pd",
-     "lisans_adi": "Public domain",
-     "ozgun_sha1": "c7b5a67f924d1f78df3255bc5e525e5bd19d71ee",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_Webb_Reveals_Cosmic_Cliffs,_Glittering_Landscape_of_Star_Birth.jpg",
-     "yazar": "Image: National Aeronautics and Space Administration (a U.S. federal government agency; https://www.nasa.gov/ ) European space agency ( https://www.esa.int/ ), Canadian Space Agency ( https://www.asc-csa.gc.ca/eng/ ) Space Telescope Science Institute ( https://www.stsci.edu/ , science operations center for the Hubble Space Telescope )"
+     "baslik": "File:Khongoryn Els 08.jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Khongoryn_Els_08.jpg/3840px-Khongoryn_Els_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lisans": "cc0",
+     "lisans_adi": "CC0",
+     "ozgun_sha1": "dea97d4f8577e2f5d6b25e23e6117ccb0101ecd6",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Khongoryn_Els_08.jpg",
+     "yazar": "Bernard Gagnon"
     },
-    "kayit": "23:118",
+    "kayit": "14:41",
     "kaynak": "Arapça: Tanzil.net, Uthmani 1.1 (CC BY 3.0) · Meal: Rowwad Tercüme Merkezi, Türkçe 1.0.4 · QuranEnc.com",
-    "kunye": "Mü’minûn Sûresi, 23:118",
+    "kunye": "İbrâhîm Sûresi, 14:41",
     "tur": "dua"
    }
   ],
-  "tarih": "2026-12-14"
+  "tarih": "2026-12-15"
  }
 }
