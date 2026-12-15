@@ -21,6 +21,7 @@
    "49:10": "2026-11-27",
    "50:16": "2026-11-25",
    "51:56": "2026-12-02",
+   "53:39": "2026-12-16",
    "55:13": "2026-11-21",
    "65:3": "2026-12-03",
    "67:2": "2026-11-28",
@@ -50,6 +51,7 @@
    "2:201": "2026-12-08",
    "3:16": "2026-11-26",
    "3:193": "2026-12-10",
+   "3:194": "2026-12-16",
    "3:38": "2026-12-01",
    "3:53": "2026-11-21",
    "3:8": "2026-11-25",
@@ -69,7 +71,7 @@
    "File:Bayanzag 03.jpg": "2026-12-07",
    "File:Bayanzag 07.jpg": "2026-12-10",
    "File:Bayanzag 10.jpg": "2026-12-14",
-   "File:Blankenburg, Luisenburg (Mai 2023).jpg": "2026-11-24",
+   "File:Blankenburg, Luisenburg (Mai 2023).jpg": "2026-12-16",
    "File:Camel at Khongoryn Els 01.jpg": "2026-11-25",
    "File:Camels in Gobi Desert 01.jpg": "2026-12-01",
    "File:Center of the Milky Way Galaxy IV – Composite.jpg": "2026-12-07",
@@ -118,12 +120,12 @@
    "File:Sunrise on Vereda del Lago.jpg": "2026-12-01",
    "File:Sunset backlight of dates.jpg": "2026-11-25",
    "File:Sunset from Dresser Hill, Charlton MA 2026-05-10.jpg": "2026-11-28",
-   "File:Sunset with tree 3.jpg": "2026-11-25",
+   "File:Sunset with tree 3.jpg": "2026-12-16",
    "File:Sunset with tree.jpg": "2026-12-06",
    "File:Un nuage au-dessus de Crévoux (Hautes-Alpes) proche cascades (mai 2021).jpg": "2026-11-27",
    "File:Utah Dunes Landscape - West Desert District.jpg": "2026-11-26",
    "File:View in an easterly direction towards the Western Alps at the location of Grenoble.jpg": "2026-12-03",
-   "File:Wadi rum desert.jpg": "2026-11-24",
+   "File:Wadi rum desert.jpg": "2026-12-16",
    "File:Waxing half moon over Brofjorden 1.jpg": "2026-12-08",
    "File:Wetterspitzen (Stubaier Alpen).jpg": "2026-12-10",
    "File:Île d'Orléans 009.jpg": "2026-11-28"
@@ -137,6 +139,7 @@
    "4313": "2026-12-09",
    "4704": "2026-12-11",
    "4709": "2026-12-15",
+   "4716": "2026-12-16",
    "4961": "2026-12-01",
    "5344": "2026-11-24",
    "5348": "2026-12-06",
@@ -164,52 +167,52 @@
    {
     "dosya": "Ayet/00-gunun-ayeti.jpg",
     "fotograf": {
-     "baslik": "File:Muemliswil Wechten 01.jpg",
-     "indirilen": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Muemliswil_Wechten_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "baslik": "File:Blankenburg, Luisenburg (Mai 2023).jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Blankenburg%2C_Luisenburg_%28Mai_2023%29.jpg/3840px-Blankenburg%2C_Luisenburg_%28Mai_2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "lisans": "cc0",
      "lisans_adi": "CC0",
-     "ozgun_sha1": "872a2e308097f1163c0641335a2823ea4ff6f459",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Muemliswil_Wechten_01.jpg",
-     "yazar": "Gestumblindi"
+     "ozgun_sha1": "f1a2481458b5d3e2f0ce69669eff8effac4a0f7d",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Blankenburg,_Luisenburg_(Mai_2023).jpg",
+     "yazar": "Romzig"
     },
-    "kayit": "3:134",
+    "kayit": "53:39",
     "kaynak": "Arapça: Tanzil.net, Uthmani 1.1 (CC BY 3.0) · Meal: Rowwad Tercüme Merkezi, Türkçe 1.0.4 · QuranEnc.com",
-    "kunye": "Âl-i İmrân Sûresi, 3:134",
+    "kunye": "Necm Sûresi, 53:39",
     "tur": "ayet"
    },
    {
     "dosya": "Hadis/00-gunun-hadisi.jpg",
     "fotograf": {
-     "baslik": "File:Moraine Lake 17092005.jpg",
-     "indirilen": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Moraine_Lake_17092005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "lisans": "pd",
-     "lisans_adi": "Public domain",
-     "ozgun_sha1": "49ae7406505d7a28b8fe0b4bef9414c104064874",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Moraine_Lake_17092005.jpg",
-     "yazar": "Gorgo"
+     "baslik": "File:Wadi rum desert.jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Wadi_rum_desert.jpg/3840px-Wadi_rum_desert.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lisans": "cc0",
+     "lisans_adi": "CC0",
+     "ozgun_sha1": "a5fb5b7e2cd7d724350a7c5b89c8c9890ef65d57",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Wadi_rum_desert.jpg",
+     "yazar": "Peter Chisholm"
     },
-    "kayit": "hadeethenc:4709",
-    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/4709",
-    "kunye": "Sahih Hadis · Buhârî rivayet etmiştir",
+    "kayit": "hadeethenc:4716",
+    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/4716",
+    "kunye": "Sahih Hadis · Tirmizî, İbn Mâce ve Ahmed rivayet etmiştir",
     "tur": "hadis"
    },
    {
     "dosya": "Dua/00-gunun-duasi.jpg",
     "fotograf": {
-     "baslik": "File:Khongoryn Els 08.jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Khongoryn_Els_08.jpg/3840px-Khongoryn_Els_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "lisans": "cc0",
-     "lisans_adi": "CC0",
-     "ozgun_sha1": "dea97d4f8577e2f5d6b25e23e6117ccb0101ecd6",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Khongoryn_Els_08.jpg",
-     "yazar": "Bernard Gagnon"
+     "baslik": "File:Sunset with tree 3.jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Sunset_with_tree_3.jpg/3840px-Sunset_with_tree_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lisans": "pd",
+     "lisans_adi": "Public domain",
+     "ozgun_sha1": "bc46878a36c46dee55889b2500318acfa1bc05b1",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Sunset_with_tree_3.jpg",
+     "yazar": "W.carter"
     },
-    "kayit": "14:41",
+    "kayit": "3:194",
     "kaynak": "Arapça: Tanzil.net, Uthmani 1.1 (CC BY 3.0) · Meal: Rowwad Tercüme Merkezi, Türkçe 1.0.4 · QuranEnc.com",
-    "kunye": "İbrâhîm Sûresi, 14:41",
+    "kunye": "Âl-i İmrân Sûresi, 3:194",
     "tur": "dua"
    }
   ],
-  "tarih": "2026-12-15"
+  "tarih": "2026-12-16"
  }
 }
