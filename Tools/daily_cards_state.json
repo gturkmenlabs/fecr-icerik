@@ -3,6 +3,7 @@
  "kullanim": {
   "ayet": {
    "103:1-3": "2026-11-18",
+   "10:62": "2026-12-17",
    "112:1-4": "2026-11-24",
    "11:115": "2026-12-05",
    "13:28": "2026-12-10",
@@ -46,6 +47,7 @@
    "23:29": "2026-11-27",
    "26:83-85": "2026-12-04",
    "27:19": "2026-12-11",
+   "28:16": "2026-12-17",
    "28:24": "2026-11-22",
    "2:127": "2026-11-28",
    "2:201": "2026-12-08",
@@ -72,7 +74,7 @@
    "File:Bayanzag 07.jpg": "2026-12-10",
    "File:Bayanzag 10.jpg": "2026-12-14",
    "File:Blankenburg, Luisenburg (Mai 2023).jpg": "2026-12-16",
-   "File:Camel at Khongoryn Els 01.jpg": "2026-11-25",
+   "File:Camel at Khongoryn Els 01.jpg": "2026-12-17",
    "File:Camels in Gobi Desert 01.jpg": "2026-12-01",
    "File:Center of the Milky Way Galaxy IV – Composite.jpg": "2026-12-07",
    "File:Desenka meadow 2016 G3.jpg": "2026-12-11",
@@ -118,12 +120,12 @@
    "File:Stormy sunset clouds over Rome, Italy.jpg": "2026-11-30",
    "File:Sun lantern in misty willows.jpg": "2026-12-03",
    "File:Sunrise on Vereda del Lago.jpg": "2026-12-01",
-   "File:Sunset backlight of dates.jpg": "2026-11-25",
+   "File:Sunset backlight of dates.jpg": "2026-12-17",
    "File:Sunset from Dresser Hill, Charlton MA 2026-05-10.jpg": "2026-11-28",
    "File:Sunset with tree 3.jpg": "2026-12-16",
    "File:Sunset with tree.jpg": "2026-12-06",
    "File:Un nuage au-dessus de Crévoux (Hautes-Alpes) proche cascades (mai 2021).jpg": "2026-11-27",
-   "File:Utah Dunes Landscape - West Desert District.jpg": "2026-11-26",
+   "File:Utah Dunes Landscape - West Desert District.jpg": "2026-12-17",
    "File:View in an easterly direction towards the Western Alps at the location of Grenoble.jpg": "2026-12-03",
    "File:Wadi rum desert.jpg": "2026-12-16",
    "File:Waxing half moon over Brofjorden 1.jpg": "2026-12-08",
@@ -150,6 +152,7 @@
    "5510": "2026-11-27",
    "5512": "2026-11-25",
    "5522": "2026-12-14",
+   "5795": "2026-12-17",
    "5796": "2026-11-21",
    "5799": "2026-11-22",
    "5803": "2026-11-20",
@@ -167,52 +170,52 @@
    {
     "dosya": "Ayet/00-gunun-ayeti.jpg",
     "fotograf": {
-     "baslik": "File:Blankenburg, Luisenburg (Mai 2023).jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Blankenburg%2C_Luisenburg_%28Mai_2023%29.jpg/3840px-Blankenburg%2C_Luisenburg_%28Mai_2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "baslik": "File:Sunset backlight of dates.jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Date_palms_backlit_at_sunset%2C_Margarita_Island.jpg/3840px-Date_palms_backlit_at_sunset%2C_Margarita_Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "lisans": "cc0",
      "lisans_adi": "CC0",
-     "ozgun_sha1": "f1a2481458b5d3e2f0ce69669eff8effac4a0f7d",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Blankenburg,_Luisenburg_(Mai_2023).jpg",
-     "yazar": "Romzig"
+     "ozgun_sha1": "9db04eaba1b8f100b36523d5de44e3d2ecdff118",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Date_palms_backlit_at_sunset,_Margarita_Island.jpg",
+     "yazar": "Wilfredo Rodríguez (Wilfredor)"
     },
-    "kayit": "53:39",
+    "kayit": "10:62",
     "kaynak": "Arapça: Tanzil.net, Uthmani 1.1 (CC BY 3.0) · Meal: Rowwad Tercüme Merkezi, Türkçe 1.0.4 · QuranEnc.com",
-    "kunye": "Necm Sûresi, 53:39",
+    "kunye": "Yûnus Sûresi, 10:62",
     "tur": "ayet"
    },
    {
     "dosya": "Hadis/00-gunun-hadisi.jpg",
     "fotograf": {
-     "baslik": "File:Wadi rum desert.jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Wadi_rum_desert.jpg/3840px-Wadi_rum_desert.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "baslik": "File:Camel at Khongoryn Els 01.jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Camel_at_Khongoryn_Els_01.jpg/3840px-Camel_at_Khongoryn_Els_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "lisans": "cc0",
      "lisans_adi": "CC0",
-     "ozgun_sha1": "a5fb5b7e2cd7d724350a7c5b89c8c9890ef65d57",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Wadi_rum_desert.jpg",
-     "yazar": "Peter Chisholm"
+     "ozgun_sha1": "4e0f44f68f679e32c8732dc30c466660cc074a61",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Camel_at_Khongoryn_Els_01.jpg",
+     "yazar": "Bernard Gagnon"
     },
-    "kayit": "hadeethenc:4716",
-    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/4716",
-    "kunye": "Sahih Hadis · Tirmizî, İbn Mâce ve Ahmed rivayet etmiştir",
+    "kayit": "hadeethenc:5795",
+    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/5795",
+    "kunye": "Sahih Hadis · Buhârî rivayet etmiştir",
     "tur": "hadis"
    },
    {
     "dosya": "Dua/00-gunun-duasi.jpg",
     "fotograf": {
-     "baslik": "File:Sunset with tree 3.jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Sunset_with_tree_3.jpg/3840px-Sunset_with_tree_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "baslik": "File:Utah Dunes Landscape - West Desert District.jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Utah_Dunes_Landscape_-_West_Desert_District.jpg/3840px-Utah_Dunes_Landscape_-_West_Desert_District.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "lisans": "pd",
      "lisans_adi": "Public domain",
-     "ozgun_sha1": "bc46878a36c46dee55889b2500318acfa1bc05b1",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Sunset_with_tree_3.jpg",
-     "yazar": "W.carter"
+     "ozgun_sha1": "74ab899dd443dd19c0ffb31dd618be3debf05694",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Utah_Dunes_Landscape_-_West_Desert_District.jpg",
+     "yazar": "Bureau of Land Management - Utah/Bob Wick"
     },
-    "kayit": "3:194",
+    "kayit": "28:16",
     "kaynak": "Arapça: Tanzil.net, Uthmani 1.1 (CC BY 3.0) · Meal: Rowwad Tercüme Merkezi, Türkçe 1.0.4 · QuranEnc.com",
-    "kunye": "Âl-i İmrân Sûresi, 3:194",
+    "kunye": "Kasas Sûresi, 28:16",
     "tur": "dua"
    }
   ],
-  "tarih": "2026-12-16"
+  "tarih": "2026-12-17"
  }
 }
