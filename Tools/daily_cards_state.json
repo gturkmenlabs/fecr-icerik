@@ -30,6 +30,7 @@
    "7:205": "2026-12-01",
    "7:56": "2026-12-07",
    "89:1-2": "2026-11-19",
+   "93:3-5": "2026-12-19",
    "94:5-6": "2026-12-08",
    "94:7-8": "2026-12-09",
    "99:7-8": "2026-11-29"
@@ -47,6 +48,7 @@
    "23:109": "2026-12-03",
    "23:118": "2026-12-14",
    "23:29": "2026-11-27",
+   "25:74": "2026-12-19",
    "26:83-85": "2026-12-04",
    "27:19": "2026-12-11",
    "28:16": "2026-12-17",
@@ -81,7 +83,7 @@
    "File:Center of the Milky Way Galaxy IV – Composite.jpg": "2026-12-07",
    "File:Desenka meadow 2016 G3.jpg": "2026-12-11",
    "File:Desenka meadow 2019 G2.jpg": "2026-12-13",
-   "File:Desna river Vinn meadow 2019 G01.jpg": "2026-11-27",
+   "File:Desna river Vinn meadow 2019 G01.jpg": "2026-12-19",
    "File:El Guamache Bay sunset.jpg": "2026-11-29",
    "File:El Guamache Bay, Margarita island.jpg": "2026-12-14",
    "File:Firestorm of Star Birth in Galaxy Centaurus A.jpg": "2026-11-30",
@@ -110,7 +112,7 @@
    "File:Muemliswil Wechten 01.jpg": "2026-12-15",
    "File:NASA’s Webb Reveals Cosmic Cliffs, Glittering Landscape of Star Birth.jpg": "2026-12-14",
    "File:Nuages à Saint-Maurice-de-Beynost le 2019-07-08.jpg": "2026-12-04",
-   "File:Parc du réservoir Beaudet.jpg": "2026-11-28",
+   "File:Parc du réservoir Beaudet.jpg": "2026-12-19",
    "File:Quill-shaped cirrus cloud.jpg": "2026-12-12",
    "File:Rainier20200906.jpg": "2026-12-07",
    "File:San Juan Valley.jpg": "2026-12-08",
@@ -126,7 +128,7 @@
    "File:Sunset from Dresser Hill, Charlton MA 2026-05-10.jpg": "2026-11-28",
    "File:Sunset with tree 3.jpg": "2026-12-16",
    "File:Sunset with tree.jpg": "2026-12-06",
-   "File:Un nuage au-dessus de Crévoux (Hautes-Alpes) proche cascades (mai 2021).jpg": "2026-11-27",
+   "File:Un nuage au-dessus de Crévoux (Hautes-Alpes) proche cascades (mai 2021).jpg": "2026-12-19",
    "File:Utah Dunes Landscape - West Desert District.jpg": "2026-12-17",
    "File:View in an easterly direction towards the Western Alps at the location of Grenoble.jpg": "2026-12-03",
    "File:Wadi rum desert.jpg": "2026-12-16",
@@ -152,6 +154,7 @@
    "5371": "2026-12-07",
    "5435": "2026-11-19",
    "5449": "2026-11-26",
+   "5496": "2026-12-19",
    "5510": "2026-11-27",
    "5512": "2026-11-25",
    "5522": "2026-12-14",
@@ -173,52 +176,52 @@
    {
     "dosya": "Ayet/00-gunun-ayeti.jpg",
     "fotograf": {
-     "baslik": "File:Kyzylkum Desert in Uzbekistan.jpg",
-     "indirilen": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Kyzylkum_Desert_in_Uzbekistan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "lisans": "cc0",
-     "lisans_adi": "CC0",
-     "ozgun_sha1": "4424c650a4fea75f63b3fbd04fb53fe02d46b573",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Kyzylkum_Desert_in_Uzbekistan.jpg",
-     "yazar": "Bgag"
+     "baslik": "File:Desna river Vinn meadow 2019 G01.jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Desna_river_Vinn_meadow_2019_G01.jpg/3840px-Desna_river_Vinn_meadow_2019_G01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lisans": "pd",
+     "lisans_adi": "Public domain",
+     "ozgun_sha1": "38b1093df5b09df98cbd348dade318e9ff4c8afb",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Desna_river_Vinn_meadow_2019_G01.jpg",
+     "yazar": "George Chernilevsky"
     },
-    "kayit": "59:18",
+    "kayit": "93:3-5",
     "kaynak": "Arapça: Tanzil.net, Uthmani 1.1 (CC BY 3.0) · Meal: Rowwad Tercüme Merkezi, Türkçe 1.0.4 · QuranEnc.com",
-    "kunye": "Haşr Sûresi, 59:18",
+    "kunye": "Duhâ Sûresi, 93:3-5",
     "tur": "ayet"
    },
    {
     "dosya": "Hadis/00-gunun-hadisi.jpg",
     "fotograf": {
-     "baslik": "File:Honigbiene (Oktober 2023).jpg",
-     "indirilen": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Honigbiene_%28Oktober_2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "baslik": "File:Un nuage au-dessus de Crévoux (Hautes-Alpes) proche cascades (mai 2021).jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Un_nuage_au-dessus_de_Cr%C3%A9voux_%28Hautes-Alpes%29_proche_cascades_%28mai_2021%29.jpg/3840px-Un_nuage_au-dessus_de_Cr%C3%A9voux_%28Hautes-Alpes%29_proche_cascades_%28mai_2021%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "lisans": "cc0",
      "lisans_adi": "CC0",
-     "ozgun_sha1": "4b8b0c5185f2eebe2dd4b6d0d42a4ba5b48a3437",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Honigbiene_(Oktober_2023).jpg",
-     "yazar": "Romzig"
+     "ozgun_sha1": "e9caefc16b9b92d7d7c1c8e2b6d9e66841a72ed3",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Un_nuage_au-dessus_de_Cr%C3%A9voux_(Hautes-Alpes)_proche_cascades_(mai_2021).jpg",
+     "yazar": "Benoît Prieur"
     },
-    "kayit": "hadeethenc:4177",
-    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/4177",
-    "kunye": "Sahih Hadis · Muttefekun aleyh",
+    "kayit": "hadeethenc:5496",
+    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/5496",
+    "kunye": "Sahih Hadis · Ebû Dâvûd, Tirmizî, İbn Mâce ve Ahmed rivayet etmiştir",
     "tur": "hadis"
    },
    {
     "dosya": "Dua/00-gunun-duasi.jpg",
     "fotograf": {
-     "baslik": "File:Lever du 16 Juillet 2025.jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Lever_du_16_Juillet_2025.jpg/3840px-Lever_du_16_Juillet_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "baslik": "File:Parc du réservoir Beaudet.jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Parc_du_r%C3%A9servoir_Beaudet.jpg/3840px-Parc_du_r%C3%A9servoir_Beaudet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "lisans": "cc0",
      "lisans_adi": "CC0",
-     "ozgun_sha1": "3b54bad72729c46871fd6b06192e48ee2f434f68",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Lever_du_16_Juillet_2025.jpg",
-     "yazar": "Smailtn Camera location 36° 46′ 21.62″ N, 10° 17′ 31.74″ E View this and other nearby images on: OpenStreetMap 36.772672; 10.292149"
+     "ozgun_sha1": "6d73921fc920e875231fdf875d13bce92b06ce09",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Parc_du_r%C3%A9servoir_Beaudet.jpg",
+     "yazar": "Wilfredo Rodríguez (Wilfredor)"
     },
-    "kayit": "20:25-28",
+    "kayit": "25:74",
     "kaynak": "Arapça: Tanzil.net, Uthmani 1.1 (CC BY 3.0) · Meal: Rowwad Tercüme Merkezi, Türkçe 1.0.4 · QuranEnc.com",
-    "kunye": "Tâ-Hâ Sûresi, 20:25-28",
+    "kunye": "Furkân Sûresi, 25:74",
     "tur": "dua"
    }
   ],
-  "tarih": "2026-12-18"
+  "tarih": "2026-12-19"
  }
 }
