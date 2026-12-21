@@ -8,6 +8,7 @@
    "11:115": "2026-12-05",
    "13:28": "2026-12-10",
    "14:7": "2026-11-20",
+   "15:99": "2026-12-21",
    "16:128": "2026-12-04",
    "25:63": "2026-11-22",
    "29:45": "2026-12-12",
@@ -65,7 +66,7 @@
    "3:8": "2026-11-25",
    "59:10": "2026-12-09",
    "60:5": "2026-11-24",
-   "7:23": "2026-11-18",
+   "7:23": "2026-12-21",
    "h:10947": "2026-11-20",
    "h:3518": "2026-11-30",
    "h:5329": "2026-11-23",
@@ -86,7 +87,7 @@
    "File:Desenka meadow 2016 G3.jpg": "2026-12-11",
    "File:Desenka meadow 2019 G2.jpg": "2026-12-13",
    "File:Desna river Vinn meadow 2019 G01.jpg": "2026-12-19",
-   "File:El Guamache Bay sunset.jpg": "2026-11-29",
+   "File:El Guamache Bay sunset.jpg": "2026-12-21",
    "File:El Guamache Bay, Margarita island.jpg": "2026-12-14",
    "File:Firestorm of Star Birth in Galaxy Centaurus A.jpg": "2026-11-30",
    "File:Flying bird.jpg": "2026-12-04",
@@ -121,9 +122,9 @@
    "File:Scuol-Motta Naluns, 15-09-2023. (actm.) 01.jpg": "2026-12-04",
    "File:Scuol-Motta Naluns, 15-09-2023. (actm.) 09.jpg": "2026-12-09",
    "File:Scuol-Motta Naluns, 15-09-2023. (actm.) 14.jpg": "2026-12-02",
-   "File:Skull Rock and the Milky Way shot 1 (35703879576).jpg": "2026-11-29",
+   "File:Skull Rock and the Milky Way shot 1 (35703879576).jpg": "2026-12-21",
    "File:Skull Rock and the Milky Way shot 2 (34902821654).jpg": "2026-11-30",
-   "File:Stormy sunset clouds over Rome, Italy.jpg": "2026-11-30",
+   "File:Stormy sunset clouds over Rome, Italy.jpg": "2026-12-21",
    "File:Sun lantern in misty willows.jpg": "2026-12-03",
    "File:Sunrise on Vereda del Lago.jpg": "2026-12-01",
    "File:Sunset backlight of dates.jpg": "2026-12-17",
@@ -146,6 +147,7 @@
    "4302": "2026-12-02",
    "4308": "2026-12-08",
    "4313": "2026-12-09",
+   "4315": "2026-12-21",
    "4704": "2026-12-11",
    "4709": "2026-12-15",
    "4716": "2026-12-16",
@@ -179,52 +181,52 @@
    {
     "dosya": "Ayet/00-gunun-ayeti.jpg",
     "fotograf": {
-     "baslik": "File:Île d'Orléans 009.jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Lavender_field_at_La_Seigneurie_de_l%27%C3%8Ele_d%27Orl%C3%A9ans_2.jpg/3840px-Lavender_field_at_La_Seigneurie_de_l%27%C3%8Ele_d%27Orl%C3%A9ans_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "lisans": "cc0",
-     "lisans_adi": "CC0",
-     "ozgun_sha1": "d186fcdf226bb052b24152d1ae91cdd684ef6156",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Lavender_field_at_La_Seigneurie_de_l%27%C3%8Ele_d%27Orl%C3%A9ans_2.jpg",
-     "yazar": "Wilfredo Rodríguez (Wilfredor)"
+     "baslik": "File:Skull Rock and the Milky Way shot 1 (35703879576).jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Skull_Rock_and_the_Milky_Way_shot_1_%2835703879576%29.jpg/3840px-Skull_Rock_and_the_Milky_Way_shot_1_%2835703879576%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lisans": "pd",
+     "lisans_adi": "Public domain",
+     "ozgun_sha1": "9bf6faa4071079d7cfabb55b716d6a335849de09",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Skull_Rock_and_the_Milky_Way_shot_1_(35703879576).jpg",
+     "yazar": "Joshua Tree National Park"
     },
-    "kayit": "41:34",
+    "kayit": "15:99",
     "kaynak": "Arapça: Tanzil.net, Uthmani 1.1 (CC BY 3.0) · Meal: Rowwad Tercüme Merkezi, Türkçe 1.0.4 · QuranEnc.com",
-    "kunye": "Fussilet Sûresi, 41:34",
+    "kunye": "Hicr Sûresi, 15:99",
     "tur": "ayet"
    },
    {
     "dosya": "Hadis/00-gunun-hadisi.jpg",
     "fotograf": {
-     "baslik": "File:Sunset from Dresser Hill, Charlton MA 2026-05-10.jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Sunset_from_Dresser_Hill%2C_Charlton_MA_2026-05-10.jpg/3840px-Sunset_from_Dresser_Hill%2C_Charlton_MA_2026-05-10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "baslik": "File:El Guamache Bay sunset.jpg",
+     "indirilen": "https://upload.wikimedia.org/wikipedia/commons/4/41/El_Guamache_Bay_sunset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "lisans": "cc0",
      "lisans_adi": "CC0",
-     "ozgun_sha1": "93b873ad18e68afc9b0d54fb7a18177dfefcc995",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Sunset_from_Dresser_Hill,_Charlton_MA_2026-05-10.jpg",
-     "yazar": "Peter Cooper Jr."
+     "ozgun_sha1": "913b1969576d93e10e791e87ed440ffc83d5e67d",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:El_Guamache_Bay_sunset.jpg",
+     "yazar": "Wilfredo Rodríguez (Wilfredor)"
     },
-    "kayit": "hadeethenc:5440",
-    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/5440",
-    "kunye": "Sahih Hadis · Muttefekun Aleyh",
+    "kayit": "hadeethenc:4315",
+    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/4315",
+    "kunye": "Hasen Hadis · İbn Mâce rivayet etmiştir - Tirmizî rivayet etmiştir - Ahmed rivayet etmiştir",
     "tur": "hadis"
    },
    {
     "dosya": "Dua/00-gunun-duasi.jpg",
     "fotograf": {
-     "baslik": "File:ISS046-E-3699.JPG",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/ISS046-E-3699.JPG/3840px-ISS046-E-3699.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "lisans": "pd",
-     "lisans_adi": "Public domain",
-     "ozgun_sha1": "3f5a7e0b3f02acf8549a3350ea2100e146faa4df",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:ISS046-E-3699.JPG",
-     "yazar": "Image courtesy of the Earth Science and Remote Sensing Unit, NASA Johnson Space Center"
+     "baslik": "File:Stormy sunset clouds over Rome, Italy.jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Stormy_sunset_clouds_over_Rome%2C_Italy.jpg/3840px-Stormy_sunset_clouds_over_Rome%2C_Italy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lisans": "cc0",
+     "lisans_adi": "CC0",
+     "ozgun_sha1": "2d7443b95fa06e709353d928d5d354e4788f6265",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Stormy_sunset_clouds_over_Rome,_Italy.jpg",
+     "yazar": "Jebulon"
     },
-    "kayit": "23:97-98",
+    "kayit": "7:23",
     "kaynak": "Arapça: Tanzil.net, Uthmani 1.1 (CC BY 3.0) · Meal: Rowwad Tercüme Merkezi, Türkçe 1.0.4 · QuranEnc.com",
-    "kunye": "Mü’minûn Sûresi, 23:97-98",
+    "kunye": "A‘râf Sûresi, 7:23",
     "tur": "dua"
    }
   ],
-  "tarih": "2026-12-20"
+  "tarih": "2026-12-21"
  }
 }
