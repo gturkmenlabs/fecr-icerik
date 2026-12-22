@@ -18,6 +18,7 @@
    "35:15": "2026-11-26",
    "39:10": "2026-11-23",
    "3:134": "2026-12-15",
+   "3:185": "2026-12-22",
    "3:92": "2026-12-11",
    "40:60": "2026-11-30",
    "41:34": "2026-12-20",
@@ -39,7 +40,7 @@
   },
   "dua": {
    "12:101": "2026-12-13",
-   "14:40": "2026-11-19",
+   "14:40": "2026-12-22",
    "14:41": "2026-12-15",
    "17:24": "2026-12-02",
    "17:80": "2026-12-07",
@@ -89,7 +90,7 @@
    "File:Desna river Vinn meadow 2019 G01.jpg": "2026-12-19",
    "File:El Guamache Bay sunset.jpg": "2026-12-21",
    "File:El Guamache Bay, Margarita island.jpg": "2026-12-14",
-   "File:Firestorm of Star Birth in Galaxy Centaurus A.jpg": "2026-11-30",
+   "File:Firestorm of Star Birth in Galaxy Centaurus A.jpg": "2026-12-22",
    "File:Flying bird.jpg": "2026-12-04",
    "File:Glattblatt-Aster (September 2025).jpg": "2026-12-12",
    "File:Honigbiene (Oktober 2023).jpg": "2026-12-18",
@@ -123,10 +124,10 @@
    "File:Scuol-Motta Naluns, 15-09-2023. (actm.) 09.jpg": "2026-12-09",
    "File:Scuol-Motta Naluns, 15-09-2023. (actm.) 14.jpg": "2026-12-02",
    "File:Skull Rock and the Milky Way shot 1 (35703879576).jpg": "2026-12-21",
-   "File:Skull Rock and the Milky Way shot 2 (34902821654).jpg": "2026-11-30",
+   "File:Skull Rock and the Milky Way shot 2 (34902821654).jpg": "2026-12-22",
    "File:Stormy sunset clouds over Rome, Italy.jpg": "2026-12-21",
    "File:Sun lantern in misty willows.jpg": "2026-12-03",
-   "File:Sunrise on Vereda del Lago.jpg": "2026-12-01",
+   "File:Sunrise on Vereda del Lago.jpg": "2026-12-22",
    "File:Sunset backlight of dates.jpg": "2026-12-17",
    "File:Sunset from Dresser Hill, Charlton MA 2026-05-10.jpg": "2026-12-20",
    "File:Sunset with tree 3.jpg": "2026-12-16",
@@ -151,6 +152,7 @@
    "4704": "2026-12-11",
    "4709": "2026-12-15",
    "4716": "2026-12-16",
+   "4717": "2026-12-22",
    "4961": "2026-12-01",
    "5344": "2026-11-24",
    "5348": "2026-12-06",
@@ -181,52 +183,52 @@
    {
     "dosya": "Ayet/00-gunun-ayeti.jpg",
     "fotograf": {
-     "baslik": "File:Skull Rock and the Milky Way shot 1 (35703879576).jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Skull_Rock_and_the_Milky_Way_shot_1_%2835703879576%29.jpg/3840px-Skull_Rock_and_the_Milky_Way_shot_1_%2835703879576%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "baslik": "File:Skull Rock and the Milky Way shot 2 (34902821654).jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Skull_Rock_and_the_Milky_Way_shot_2_%2834902821654%29.jpg/3840px-Skull_Rock_and_the_Milky_Way_shot_2_%2834902821654%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "lisans": "pd",
      "lisans_adi": "Public domain",
-     "ozgun_sha1": "9bf6faa4071079d7cfabb55b716d6a335849de09",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Skull_Rock_and_the_Milky_Way_shot_1_(35703879576).jpg",
+     "ozgun_sha1": "fa91a15fccd33234132dfe876daf146246e8fd64",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Skull_Rock_and_the_Milky_Way_shot_2_(34902821654).jpg",
      "yazar": "Joshua Tree National Park"
     },
-    "kayit": "15:99",
+    "kayit": "3:185",
     "kaynak": "Arapça: Tanzil.net, Uthmani 1.1 (CC BY 3.0) · Meal: Rowwad Tercüme Merkezi, Türkçe 1.0.4 · QuranEnc.com",
-    "kunye": "Hicr Sûresi, 15:99",
+    "kunye": "Âl-i İmrân Sûresi, 3:185",
     "tur": "ayet"
    },
    {
     "dosya": "Hadis/00-gunun-hadisi.jpg",
     "fotograf": {
-     "baslik": "File:El Guamache Bay sunset.jpg",
-     "indirilen": "https://upload.wikimedia.org/wikipedia/commons/4/41/El_Guamache_Bay_sunset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "lisans": "cc0",
-     "lisans_adi": "CC0",
-     "ozgun_sha1": "913b1969576d93e10e791e87ed440ffc83d5e67d",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:El_Guamache_Bay_sunset.jpg",
-     "yazar": "Wilfredo Rodríguez (Wilfredor)"
+     "baslik": "File:Firestorm of Star Birth in Galaxy Centaurus A.jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Firestorm_of_Star_Birth_in_Galaxy_Centaurus_A.jpg/3840px-Firestorm_of_Star_Birth_in_Galaxy_Centaurus_A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lisans": "pd",
+     "lisans_adi": "Public domain",
+     "ozgun_sha1": "983897a43afe10ad3d3e33d3586bcaf375745391",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Firestorm_of_Star_Birth_in_Galaxy_Centaurus_A.jpg",
+     "yazar": "NASA; uploaded by User:Dipankan001 ."
     },
-    "kayit": "hadeethenc:4315",
-    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/4315",
-    "kunye": "Hasen Hadis · İbn Mâce rivayet etmiştir - Tirmizî rivayet etmiştir - Ahmed rivayet etmiştir",
+    "kayit": "hadeethenc:4717",
+    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/4717",
+    "kunye": "Sahih Hadis · Muttefekun aleyh",
     "tur": "hadis"
    },
    {
     "dosya": "Dua/00-gunun-duasi.jpg",
     "fotograf": {
-     "baslik": "File:Stormy sunset clouds over Rome, Italy.jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Stormy_sunset_clouds_over_Rome%2C_Italy.jpg/3840px-Stormy_sunset_clouds_over_Rome%2C_Italy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "baslik": "File:Sunrise on Vereda del Lago.jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Sunrise_on_Vereda_del_Lago.jpg/3840px-Sunrise_on_Vereda_del_Lago.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "lisans": "cc0",
      "lisans_adi": "CC0",
-     "ozgun_sha1": "2d7443b95fa06e709353d928d5d354e4788f6265",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Stormy_sunset_clouds_over_Rome,_Italy.jpg",
-     "yazar": "Jebulon"
+     "ozgun_sha1": "e9eb274ca23ebd22882c6c54a82a4e697f7fb5c5",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Sunrise_on_Vereda_del_Lago.jpg",
+     "yazar": "Wilfredo Rodríguez (Wilfredor)"
     },
-    "kayit": "7:23",
+    "kayit": "14:40",
     "kaynak": "Arapça: Tanzil.net, Uthmani 1.1 (CC BY 3.0) · Meal: Rowwad Tercüme Merkezi, Türkçe 1.0.4 · QuranEnc.com",
-    "kunye": "A‘râf Sûresi, 7:23",
+    "kunye": "İbrâhîm Sûresi, 14:40",
     "tur": "dua"
    }
   ],
-  "tarih": "2026-12-21"
+  "tarih": "2026-12-22"
  }
 }
