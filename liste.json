@@ -20,8 +20,8 @@
   {
    "download_url": "https://raw.githubusercontent.com/gturkmenlabs/fecr-icerik/main/Bilgi/bilgiler.json",
    "name": "bilgiler.json",
-   "sha": "d6f2193971cb466f1e2574bc3f3adeda2c30ac22",
-   "size": 9644,
+   "sha": "6b336dff3d03937bf8e707db9637e8bbcbbf8d6a",
+   "size": 10390,
    "type": "file"
   }
  ],
@@ -139,8 +139,8 @@
   {
    "download_url": "https://raw.githubusercontent.com/gturkmenlabs/fecr-icerik/main/Tools/daily_info_state.json",
    "name": "daily_info_state.json",
-   "sha": "0db6765a9a1747464ed41cffc442a85c6a97cff7",
-   "size": 16202,
+   "sha": "d946a2a775c472986fca3d668c2e18edc002aa2f",
+   "size": 16444,
    "type": "file"
   },
   {
