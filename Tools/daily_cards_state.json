@@ -29,6 +29,7 @@
    "53:39": "2026-12-16",
    "55:13": "2026-11-21",
    "59:18": "2026-12-18",
+   "64:11": "2026-12-24",
    "65:3": "2026-12-03",
    "67:2": "2026-11-28",
    "7:205": "2026-12-01",
@@ -64,7 +65,7 @@
    "3:193": "2026-12-10",
    "3:194": "2026-12-16",
    "3:38": "2026-12-01",
-   "3:53": "2026-11-21",
+   "3:53": "2026-12-24",
    "3:8": "2026-11-25",
    "59:10": "2026-12-09",
    "60:5": "2026-11-24",
@@ -101,8 +102,8 @@
    "File:Khongoryn Els 08.jpg": "2026-12-15",
    "File:Khongoryn Els 10.jpg": "2026-12-13",
    "File:Komargorod pond 2013 G3.jpg": "2026-12-05",
-   "File:Komargorod pond 2013 G5.jpg": "2026-12-03",
-   "File:Kuznetsk Alatau 1.jpg": "2026-12-02",
+   "File:Komargorod pond 2013 G5.jpg": "2026-12-24",
+   "File:Kuznetsk Alatau 1.jpg": "2026-12-24",
    "File:Kyzylkum Desert in Uzbekistan.jpg": "2026-12-18",
    "File:Las Guevaras Sunset, Margarita Island.jpg": "2026-12-06",
    "File:Last sunlight on Rochetaillée, from Villard-Reculas, 2026.jpg": "2026-12-09",
@@ -123,7 +124,7 @@
    "File:San Juan Valley.jpg": "2026-12-08",
    "File:Scuol-Motta Naluns, 15-09-2023. (actm.) 01.jpg": "2026-12-04",
    "File:Scuol-Motta Naluns, 15-09-2023. (actm.) 09.jpg": "2026-12-09",
-   "File:Scuol-Motta Naluns, 15-09-2023. (actm.) 14.jpg": "2026-12-02",
+   "File:Scuol-Motta Naluns, 15-09-2023. (actm.) 14.jpg": "2026-12-24",
    "File:Skull Rock and the Milky Way shot 1 (35703879576).jpg": "2026-12-21",
    "File:Skull Rock and the Milky Way shot 2 (34902821654).jpg": "2026-12-22",
    "File:Stormy sunset clouds over Rome, Italy.jpg": "2026-12-21",
@@ -161,6 +162,7 @@
    "5361": "2026-12-04",
    "5371": "2026-12-07",
    "5435": "2026-11-19",
+   "5437": "2026-12-24",
    "5440": "2026-12-20",
    "5449": "2026-11-26",
    "5496": "2026-12-19",
@@ -185,52 +187,52 @@
    {
     "dosya": "Ayet/00-gunun-ayeti.jpg",
     "fotograf": {
-     "baslik": "File:Mt Redoubt 2009-03-21 1237756418 ak231.JPG",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Mt_Redoubt_2009-03-21_1237756418_ak231.JPG/3840px-Mt_Redoubt_2009-03-21_1237756418_ak231.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "lisans": "pd",
-     "lisans_adi": "Public domain",
-     "ozgun_sha1": "fcb7d8c8dd76d95f9222d62e27db0a2be3b3c3cf",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Mt_Redoubt_2009-03-21_1237756418_ak231.JPG",
-     "yazar": "Cyrus Read, AVO/USGS"
+     "baslik": "File:Scuol-Motta Naluns, 15-09-2023. (actm.) 14.jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Scuol-Motta_Naluns%2C_15-09-2023._%28actm.%29_14.jpg/3840px-Scuol-Motta_Naluns%2C_15-09-2023._%28actm.%29_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lisans": "cc0",
+     "lisans_adi": "CC0",
+     "ozgun_sha1": "d012d53dc6eace738c39a1a82201d95599a5b4f1",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Scuol-Motta_Naluns,_15-09-2023._(actm.)_14.jpg",
+     "yazar": "Agnes Monkelbaan"
     },
-    "kayit": "2:186",
+    "kayit": "64:11",
     "kaynak": "Arapça: Tanzil.net, Uthmani 1.1 (CC BY 3.0) · Meal: Rowwad Tercüme Merkezi, Türkçe 1.0.4 · QuranEnc.com",
-    "kunye": "Bakara Sûresi, 2:186",
+    "kunye": "Tegâbün Sûresi, 64:11",
     "tur": "ayet"
    },
    {
     "dosya": "Hadis/00-gunun-hadisi.jpg",
     "fotograf": {
-     "baslik": "File:Camels in Gobi Desert 01.jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Camels_in_Gobi_Desert_01.jpg/3840px-Camels_in_Gobi_Desert_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "lisans": "cc0",
-     "lisans_adi": "CC0",
-     "ozgun_sha1": "ee2a78e2c7ccd2b848a20244d1f4a1469554b341",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Camels_in_Gobi_Desert_01.jpg",
-     "yazar": "Bernard Gagnon"
+     "baslik": "File:Kuznetsk Alatau 1.jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Kuznetsk_Alatau_1.jpg/3840px-Kuznetsk_Alatau_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lisans": "pd",
+     "lisans_adi": "Public domain",
+     "ozgun_sha1": "daca404fe5ebaf6e07edb6c7682dd125ab09e16d",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Kuznetsk_Alatau_1.jpg",
+     "yazar": "Dmitry A. Mottl"
     },
-    "kayit": "hadeethenc:3361",
-    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/3361",
-    "kunye": "Sahih Hadis · Müslim rivayet etmiştir",
+    "kayit": "hadeethenc:5437",
+    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/5437",
+    "kunye": "Sahih Hadis · Muttefekun aleyh",
     "tur": "hadis"
    },
    {
     "dosya": "Dua/00-gunun-duasi.jpg",
     "fotograf": {
-     "baslik": "File:Milky Way over dunes in Great Sand Dunes National Park, Colorado, United States.jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Milky_Way_over_dunes_in_Great_Sand_Dunes_National_Park%2C_Colorado%2C_United_States.jpg/3840px-Milky_Way_over_dunes_in_Great_Sand_Dunes_National_Park%2C_Colorado%2C_United_States.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "baslik": "File:Komargorod pond 2013 G5.jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Komargorod_pond_2013_G5.jpg/3840px-Komargorod_pond_2013_G5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "lisans": "pd",
      "lisans_adi": "Public domain",
-     "ozgun_sha1": "102da4f63fa2500f4aac0e763bfcddd6f679b873",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Milky_Way_over_dunes_in_Great_Sand_Dunes_National_Park,_Colorado,_United_States.jpg",
-     "yazar": "NPS/Patrick Myers"
+     "ozgun_sha1": "c1bf5ab2cb1070278b6ae3abba4a4d174c7f1968",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Komargorod_pond_2013_G5.jpg",
+     "yazar": "George Chernilevsky"
     },
-    "kayit": "hadeethenc:10947",
-    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/10947",
-    "kunye": "Sahih Hadis · Müslim rivayet etmiştir",
+    "kayit": "3:53",
+    "kaynak": "Arapça: Tanzil.net, Uthmani 1.1 (CC BY 3.0) · Meal: Rowwad Tercüme Merkezi, Türkçe 1.0.4 · QuranEnc.com",
+    "kunye": "Âl-i İmrân Sûresi, 3:53",
     "tur": "dua"
    }
   ],
-  "tarih": "2026-12-23"
+  "tarih": "2026-12-24"
  }
 }
