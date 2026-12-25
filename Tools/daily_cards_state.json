@@ -10,6 +10,7 @@
    "14:7": "2026-11-20",
    "15:99": "2026-12-21",
    "16:128": "2026-12-04",
+   "17:78": "2026-12-25",
    "25:63": "2026-11-22",
    "29:45": "2026-12-12",
    "2:153": "2026-12-06",
@@ -58,7 +59,7 @@
    "26:83-85": "2026-12-04",
    "27:19": "2026-12-11",
    "28:16": "2026-12-17",
-   "28:24": "2026-11-22",
+   "28:24": "2026-12-25",
    "2:127": "2026-11-28",
    "2:201": "2026-12-08",
    "3:16": "2026-11-26",
@@ -93,7 +94,7 @@
    "File:El Guamache Bay sunset.jpg": "2026-12-21",
    "File:El Guamache Bay, Margarita island.jpg": "2026-12-14",
    "File:Firestorm of Star Birth in Galaxy Centaurus A.jpg": "2026-12-22",
-   "File:Flying bird.jpg": "2026-12-04",
+   "File:Flying bird.jpg": "2026-12-25",
    "File:Glattblatt-Aster (September 2025).jpg": "2026-12-12",
    "File:Honigbiene (Oktober 2023).jpg": "2026-12-18",
    "File:ISS046-E-3699.JPG": "2026-12-20",
@@ -128,7 +129,7 @@
    "File:Skull Rock and the Milky Way shot 1 (35703879576).jpg": "2026-12-21",
    "File:Skull Rock and the Milky Way shot 2 (34902821654).jpg": "2026-12-22",
    "File:Stormy sunset clouds over Rome, Italy.jpg": "2026-12-21",
-   "File:Sun lantern in misty willows.jpg": "2026-12-03",
+   "File:Sun lantern in misty willows.jpg": "2026-12-25",
    "File:Sunrise on Vereda del Lago.jpg": "2026-12-22",
    "File:Sunset backlight of dates.jpg": "2026-12-17",
    "File:Sunset from Dresser Hill, Charlton MA 2026-05-10.jpg": "2026-12-20",
@@ -136,7 +137,7 @@
    "File:Sunset with tree.jpg": "2026-12-06",
    "File:Un nuage au-dessus de Crévoux (Hautes-Alpes) proche cascades (mai 2021).jpg": "2026-12-19",
    "File:Utah Dunes Landscape - West Desert District.jpg": "2026-12-17",
-   "File:View in an easterly direction towards the Western Alps at the location of Grenoble.jpg": "2026-12-03",
+   "File:View in an easterly direction towards the Western Alps at the location of Grenoble.jpg": "2026-12-25",
    "File:Wadi rum desert.jpg": "2026-12-16",
    "File:Waxing half moon over Brofjorden 1.jpg": "2026-12-08",
    "File:Wetterspitzen (Stubaier Alpen).jpg": "2026-12-10",
@@ -146,6 +147,7 @@
    "3074": "2026-11-18",
    "3083": "2026-12-05",
    "3361": "2026-12-23",
+   "3709": "2026-12-25",
    "3911": "2026-12-13",
    "4177": "2026-12-18",
    "4302": "2026-12-02",
@@ -187,52 +189,52 @@
    {
     "dosya": "Ayet/00-gunun-ayeti.jpg",
     "fotograf": {
-     "baslik": "File:Scuol-Motta Naluns, 15-09-2023. (actm.) 14.jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Scuol-Motta_Naluns%2C_15-09-2023._%28actm.%29_14.jpg/3840px-Scuol-Motta_Naluns%2C_15-09-2023._%28actm.%29_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "lisans": "cc0",
-     "lisans_adi": "CC0",
-     "ozgun_sha1": "d012d53dc6eace738c39a1a82201d95599a5b4f1",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Scuol-Motta_Naluns,_15-09-2023._(actm.)_14.jpg",
-     "yazar": "Agnes Monkelbaan"
+     "baslik": "File:Sun lantern in misty willows.jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Sun_lantern_in_misty_willows.jpg/1920px-Sun_lantern_in_misty_willows.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lisans": "pd",
+     "lisans_adi": "Public domain",
+     "ozgun_sha1": "97f8529242d640497c8ecb05eeae50e85d891dc3",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Sun_lantern_in_misty_willows.jpg",
+     "yazar": "W.carter"
     },
-    "kayit": "64:11",
+    "kayit": "17:78",
     "kaynak": "Arapça: Tanzil.net, Uthmani 1.1 (CC BY 3.0) · Meal: Rowwad Tercüme Merkezi, Türkçe 1.0.4 · QuranEnc.com",
-    "kunye": "Tegâbün Sûresi, 64:11",
+    "kunye": "İsrâ Sûresi, 17:78",
     "tur": "ayet"
    },
    {
     "dosya": "Hadis/00-gunun-hadisi.jpg",
     "fotograf": {
-     "baslik": "File:Kuznetsk Alatau 1.jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Kuznetsk_Alatau_1.jpg/3840px-Kuznetsk_Alatau_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "lisans": "pd",
-     "lisans_adi": "Public domain",
-     "ozgun_sha1": "daca404fe5ebaf6e07edb6c7682dd125ab09e16d",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Kuznetsk_Alatau_1.jpg",
-     "yazar": "Dmitry A. Mottl"
+     "baslik": "File:View in an easterly direction towards the Western Alps at the location of Grenoble.jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/View_in_an_easterly_direction_towards_the_Western_Alps_at_the_location_of_Grenoble.jpg/3840px-View_in_an_easterly_direction_towards_the_Western_Alps_at_the_location_of_Grenoble.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lisans": "cc0",
+     "lisans_adi": "CC0",
+     "ozgun_sha1": "5b9088a6dff2e5413f332149ecdb1d81bc8d08da",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:View_in_an_easterly_direction_towards_the_Western_Alps_at_the_location_of_Grenoble.jpg",
+     "yazar": "Dktue"
     },
-    "kayit": "hadeethenc:5437",
-    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/5437",
-    "kunye": "Sahih Hadis · Muttefekun aleyh",
+    "kayit": "hadeethenc:3709",
+    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/3709",
+    "kunye": "Sahih Hadis · Tirmizî rivayet etmiştir - Ahmed rivayet etmiştir - Dârimî rivayet etmiştir",
     "tur": "hadis"
    },
    {
     "dosya": "Dua/00-gunun-duasi.jpg",
     "fotograf": {
-     "baslik": "File:Komargorod pond 2013 G5.jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Komargorod_pond_2013_G5.jpg/3840px-Komargorod_pond_2013_G5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "baslik": "File:Flying bird.jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Flying_bird.jpg/3840px-Flying_bird.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "lisans": "pd",
      "lisans_adi": "Public domain",
-     "ozgun_sha1": "c1bf5ab2cb1070278b6ae3abba4a4d174c7f1968",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Komargorod_pond_2013_G5.jpg",
-     "yazar": "George Chernilevsky"
+     "ozgun_sha1": "29cd4c988508b4cbfca52b3954ec57025272cabd",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Flying_bird.jpg",
+     "yazar": "kallerna"
     },
-    "kayit": "3:53",
+    "kayit": "28:24",
     "kaynak": "Arapça: Tanzil.net, Uthmani 1.1 (CC BY 3.0) · Meal: Rowwad Tercüme Merkezi, Türkçe 1.0.4 · QuranEnc.com",
-    "kunye": "Âl-i İmrân Sûresi, 3:53",
+    "kunye": "Kasas Sûresi, 28:24",
     "tur": "dua"
    }
   ],
-  "tarih": "2026-12-24"
+  "tarih": "2026-12-25"
  }
 }
