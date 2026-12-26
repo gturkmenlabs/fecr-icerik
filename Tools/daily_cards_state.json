@@ -10,6 +10,7 @@
    "14:7": "2026-11-20",
    "15:99": "2026-12-21",
    "16:128": "2026-12-04",
+   "16:18": "2026-12-26",
    "17:78": "2026-12-25",
    "25:63": "2026-11-22",
    "29:45": "2026-12-12",
@@ -73,7 +74,7 @@
    "7:23": "2026-12-21",
    "h:10947": "2026-12-23",
    "h:3518": "2026-11-30",
-   "h:5329": "2026-11-23",
+   "h:5329": "2026-12-26",
    "h:5491": "2026-11-29"
   },
   "fotograf": {
@@ -102,7 +103,7 @@
    "File:Juan Griego Sunset.jpg": "2026-12-09",
    "File:Khongoryn Els 08.jpg": "2026-12-15",
    "File:Khongoryn Els 10.jpg": "2026-12-13",
-   "File:Komargorod pond 2013 G3.jpg": "2026-12-05",
+   "File:Komargorod pond 2013 G3.jpg": "2026-12-26",
    "File:Komargorod pond 2013 G5.jpg": "2026-12-24",
    "File:Kuznetsk Alatau 1.jpg": "2026-12-24",
    "File:Kyzylkum Desert in Uzbekistan.jpg": "2026-12-18",
@@ -118,12 +119,12 @@
    "File:Mt Redoubt 2009-03-21 1237756418 ak231.JPG": "2026-12-23",
    "File:Muemliswil Wechten 01.jpg": "2026-12-15",
    "File:NASA’s Webb Reveals Cosmic Cliffs, Glittering Landscape of Star Birth.jpg": "2026-12-14",
-   "File:Nuages à Saint-Maurice-de-Beynost le 2019-07-08.jpg": "2026-12-04",
+   "File:Nuages à Saint-Maurice-de-Beynost le 2019-07-08.jpg": "2026-12-26",
    "File:Parc du réservoir Beaudet.jpg": "2026-12-19",
    "File:Quill-shaped cirrus cloud.jpg": "2026-12-12",
    "File:Rainier20200906.jpg": "2026-12-07",
    "File:San Juan Valley.jpg": "2026-12-08",
-   "File:Scuol-Motta Naluns, 15-09-2023. (actm.) 01.jpg": "2026-12-04",
+   "File:Scuol-Motta Naluns, 15-09-2023. (actm.) 01.jpg": "2026-12-26",
    "File:Scuol-Motta Naluns, 15-09-2023. (actm.) 09.jpg": "2026-12-09",
    "File:Scuol-Motta Naluns, 15-09-2023. (actm.) 14.jpg": "2026-12-24",
    "File:Skull Rock and the Milky Way shot 1 (35703879576).jpg": "2026-12-21",
@@ -179,6 +180,7 @@
    "5866": "2026-11-30",
    "6267": "2026-12-12",
    "6405": "2026-11-29",
+   "66233": "2026-12-26",
    "66255": "2026-12-10",
    "66272": "2026-11-23",
    "66511": "2026-11-28"
@@ -189,52 +191,52 @@
    {
     "dosya": "Ayet/00-gunun-ayeti.jpg",
     "fotograf": {
-     "baslik": "File:Sun lantern in misty willows.jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Sun_lantern_in_misty_willows.jpg/1920px-Sun_lantern_in_misty_willows.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "lisans": "pd",
-     "lisans_adi": "Public domain",
-     "ozgun_sha1": "97f8529242d640497c8ecb05eeae50e85d891dc3",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Sun_lantern_in_misty_willows.jpg",
-     "yazar": "W.carter"
+     "baslik": "File:Nuages à Saint-Maurice-de-Beynost le 2019-07-08.jpg",
+     "indirilen": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Nuages_%C3%A0_Saint-Maurice-de-Beynost_le_2019-07-08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "lisans": "cc0",
+     "lisans_adi": "CC0",
+     "ozgun_sha1": "d300b15aa138d3f735d99ae98ed930f6c99b7b76",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Nuages_%C3%A0_Saint-Maurice-de-Beynost_le_2019-07-08.jpg",
+     "yazar": "Benoît Prieur"
     },
-    "kayit": "17:78",
+    "kayit": "16:18",
     "kaynak": "Arapça: Tanzil.net, Uthmani 1.1 (CC BY 3.0) · Meal: Rowwad Tercüme Merkezi, Türkçe 1.0.4 · QuranEnc.com",
-    "kunye": "İsrâ Sûresi, 17:78",
+    "kunye": "Nahl Sûresi, 16:18",
     "tur": "ayet"
    },
    {
     "dosya": "Hadis/00-gunun-hadisi.jpg",
     "fotograf": {
-     "baslik": "File:View in an easterly direction towards the Western Alps at the location of Grenoble.jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/View_in_an_easterly_direction_towards_the_Western_Alps_at_the_location_of_Grenoble.jpg/3840px-View_in_an_easterly_direction_towards_the_Western_Alps_at_the_location_of_Grenoble.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "baslik": "File:Scuol-Motta Naluns, 15-09-2023. (actm.) 01.jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Scuol-Motta_Naluns%2C_15-09-2023._%28actm.%29_01.jpg/3840px-Scuol-Motta_Naluns%2C_15-09-2023._%28actm.%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "lisans": "cc0",
      "lisans_adi": "CC0",
-     "ozgun_sha1": "5b9088a6dff2e5413f332149ecdb1d81bc8d08da",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:View_in_an_easterly_direction_towards_the_Western_Alps_at_the_location_of_Grenoble.jpg",
-     "yazar": "Dktue"
+     "ozgun_sha1": "61c24e20344512344ae67549e866e9cbc6b4d43b",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Scuol-Motta_Naluns,_15-09-2023._(actm.)_01.jpg",
+     "yazar": "Agnes Monkelbaan"
     },
-    "kayit": "hadeethenc:3709",
-    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/3709",
-    "kunye": "Sahih Hadis · Tirmizî rivayet etmiştir - Ahmed rivayet etmiştir - Dârimî rivayet etmiştir",
+    "kayit": "hadeethenc:66233",
+    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/66233",
+    "kunye": "Hasen hadis · Buhârî, el-Edebü’l-Müfred’de, Ahmed ve Beyhakî de rivayet etmiştir",
     "tur": "hadis"
    },
    {
     "dosya": "Dua/00-gunun-duasi.jpg",
     "fotograf": {
-     "baslik": "File:Flying bird.jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Flying_bird.jpg/3840px-Flying_bird.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "baslik": "File:Komargorod pond 2013 G3.jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Komargorod_pond_2013_G3.jpg/3840px-Komargorod_pond_2013_G3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "lisans": "pd",
      "lisans_adi": "Public domain",
-     "ozgun_sha1": "29cd4c988508b4cbfca52b3954ec57025272cabd",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Flying_bird.jpg",
-     "yazar": "kallerna"
+     "ozgun_sha1": "af0d20dda40aea2249c01fe63bf89e65103651e1",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Komargorod_pond_2013_G3.jpg",
+     "yazar": "George Chernilevsky"
     },
-    "kayit": "28:24",
-    "kaynak": "Arapça: Tanzil.net, Uthmani 1.1 (CC BY 3.0) · Meal: Rowwad Tercüme Merkezi, Türkçe 1.0.4 · QuranEnc.com",
-    "kunye": "Kasas Sûresi, 28:24",
+    "kayit": "hadeethenc:5329",
+    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/5329",
+    "kunye": "Sahih Hadis · Tirmizî rivayet etmiştir",
     "tur": "dua"
    }
   ],
-  "tarih": "2026-12-25"
+  "tarih": "2026-12-26"
  }
 }
