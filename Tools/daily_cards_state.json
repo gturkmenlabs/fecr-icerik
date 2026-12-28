@@ -26,6 +26,7 @@
    "40:60": "2026-11-30",
    "41:34": "2026-12-20",
    "49:10": "2026-11-27",
+   "49:13": "2026-12-28",
    "50:16": "2026-11-25",
    "51:56": "2026-12-02",
    "53:39": "2026-12-16",
@@ -69,7 +70,7 @@
    "3:194": "2026-12-16",
    "3:38": "2026-12-01",
    "3:53": "2026-12-24",
-   "3:8": "2026-11-25",
+   "3:8": "2026-12-28",
    "59:10": "2026-12-09",
    "60:5": "2026-12-27",
    "7:23": "2026-12-21",
@@ -89,7 +90,7 @@
    "File:Blankenburg, Luisenburg (Mai 2023).jpg": "2026-12-16",
    "File:Camel at Khongoryn Els 01.jpg": "2026-12-17",
    "File:Camels in Gobi Desert 01.jpg": "2026-12-23",
-   "File:Center of the Milky Way Galaxy IV – Composite.jpg": "2026-12-07",
+   "File:Center of the Milky Way Galaxy IV – Composite.jpg": "2026-12-28",
    "File:Desenka meadow 2016 G3.jpg": "2026-12-11",
    "File:Desenka meadow 2019 G2.jpg": "2026-12-13",
    "File:Desna river Vinn meadow 2019 G01.jpg": "2026-12-19",
@@ -108,10 +109,10 @@
    "File:Komargorod pond 2013 G5.jpg": "2026-12-24",
    "File:Kuznetsk Alatau 1.jpg": "2026-12-24",
    "File:Kyzylkum Desert in Uzbekistan.jpg": "2026-12-18",
-   "File:Las Guevaras Sunset, Margarita Island.jpg": "2026-12-06",
+   "File:Las Guevaras Sunset, Margarita Island.jpg": "2026-12-28",
    "File:Last sunlight on Rochetaillée, from Villard-Reculas, 2026.jpg": "2026-12-09",
    "File:Lever du 16 Juillet 2025.jpg": "2026-12-18",
-   "File:Main Range Track, Kosciuszko National Park 12.jpg": "2026-12-06",
+   "File:Main Range Track, Kosciuszko National Park 12.jpg": "2026-12-28",
    "File:Marmolada, Italy.jpg": "2026-12-27",
    "File:Milky Way Galaxy of Joshua Tree (18202055872).jpg": "2026-12-11",
    "File:Milky Way IR Spitzer.jpg": "2026-12-13",
@@ -171,6 +172,7 @@
    "5449": "2026-11-26",
    "5478": "2026-12-27",
    "5496": "2026-12-19",
+   "5499": "2026-12-28",
    "5510": "2026-11-27",
    "5512": "2026-11-25",
    "5522": "2026-12-14",
@@ -193,52 +195,52 @@
    {
     "dosya": "Ayet/00-gunun-ayeti.jpg",
     "fotograf": {
-     "baslik": "File:Marmolada, Italy.jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Marmolada%2C_Italy.jpg/3840px-Marmolada%2C_Italy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "baslik": "File:Main Range Track, Kosciuszko National Park 12.jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Main_Range_Track%2C_Kosciuszko_National_Park_12.jpg/3840px-Main_Range_Track%2C_Kosciuszko_National_Park_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "lisans": "cc0",
      "lisans_adi": "CC0",
-     "ozgun_sha1": "d557c8ec714758c85a11a65500841762da3af891",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Marmolada,_Italy.jpg",
-     "yazar": "Marco Bonomo"
+     "ozgun_sha1": "1a0e976df6f5dd8a101708cbb92f2f93990b2fe1",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Main_Range_Track,_Kosciuszko_National_Park_12.jpg",
+     "yazar": "Dhx1"
     },
-    "kayit": "6:162",
+    "kayit": "49:13",
     "kaynak": "Arapça: Tanzil.net, Uthmani 1.1 (CC BY 3.0) · Meal: Rowwad Tercüme Merkezi, Türkçe 1.0.4 · QuranEnc.com",
-    "kunye": "En‘âm Sûresi, 6:162",
+    "kunye": "Hucurât Sûresi, 49:13",
     "tur": "ayet"
    },
    {
     "dosya": "Hadis/00-gunun-hadisi.jpg",
     "fotograf": {
-     "baslik": "File:Atardecer en Selva del Estado Anzoategui en Chaguaramal.jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Atardecer_en_Selva_del_Estado_Anzoategui_en_Chaguaramal.jpg/3840px-Atardecer_en_Selva_del_Estado_Anzoategui_en_Chaguaramal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "baslik": "File:Las Guevaras Sunset, Margarita Island.jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Las_Guevaras_Sunset%2C_Margarita_Island.jpg/3840px-Las_Guevaras_Sunset%2C_Margarita_Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "lisans": "cc0",
      "lisans_adi": "CC0",
-     "ozgun_sha1": "ae00ae4306cbe824f229a4f46d4a1e5505e60a47",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Atardecer_en_Selva_del_Estado_Anzoategui_en_Chaguaramal.jpg",
+     "ozgun_sha1": "e7d252346074ffec78c49f64bb79c43403a97ad7",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Las_Guevaras_Sunset,_Margarita_Island.jpg",
      "yazar": "Wilfredo Rodríguez (Wilfredor)"
     },
-    "kayit": "hadeethenc:5478",
-    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/5478",
-    "kunye": "Sahih Hadis · Muttefekun aleyh",
+    "kayit": "hadeethenc:5499",
+    "kaynak": "HadeethEnc.com · Nebevi Hadisler Ansiklopedisi Tercümesi v1.71.0 · hadeethenc.com/tr/browse/hadith/5499",
+    "kunye": "Hasen hadis · Ebû Dâvûd, Tirmizî ve İbn Mâce rivayet etmiştir",
     "tur": "hadis"
    },
    {
     "dosya": "Dua/00-gunun-duasi.jpg",
     "fotograf": {
-     "baslik": "File:Sunset with tree.jpg",
-     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Sunset_with_tree.jpg/1920px-Sunset_with_tree.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "baslik": "File:Center of the Milky Way Galaxy IV – Composite.jpg",
+     "indirilen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg/3840px-Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "lisans": "pd",
      "lisans_adi": "Public domain",
-     "ozgun_sha1": "ba0270a17ff36a64417a841d0aaa083d08dc09dd",
-     "sayfa": "https://commons.wikimedia.org/wiki/File:Sunset_with_tree.jpg",
-     "yazar": "W.carter"
+     "ozgun_sha1": "d750b324fe8e69ffb597f1ccad5d2d142afcb200",
+     "sayfa": "https://commons.wikimedia.org/wiki/File:Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg",
+     "yazar": "NASA/JPL-Caltech/ESA/CXC/STScI"
     },
-    "kayit": "60:5",
+    "kayit": "3:8",
     "kaynak": "Arapça: Tanzil.net, Uthmani 1.1 (CC BY 3.0) · Meal: Rowwad Tercüme Merkezi, Türkçe 1.0.4 · QuranEnc.com",
-    "kunye": "Mümtehine Sûresi, 60:5",
+    "kunye": "Âl-i İmrân Sûresi, 3:8",
     "tur": "dua"
    }
   ],
-  "tarih": "2026-12-27"
+  "tarih": "2026-12-28"
  }
 }
